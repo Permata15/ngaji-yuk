@@ -1,0 +1,25 @@
+NGAJI YUK - Aplikasi Belajar Mengaji, Tajwid, Al-Qur'an 30 Juz, Doa, Zikir, Jadwal Sholat & Kiblat
+Hak cipta (c) 2026 Rahli Permata S. Seluruh hak dilindungi.
+
+LISENSI PENGGUNAAN (GRATIS, NONKOMERSIAL)
+1. Aplikasi ini boleh digunakan, dipasang, dan dibagikan secara GRATIS untuk belajar, mengajar,
+   dan berdakwah oleh perorangan, keluarga, sekolah, masjid, TPA/TPQ, dan lembaga pendidikan.
+2. DILARANG memperjualbelikan aplikasi ini, baik sebagian maupun seluruhnya, termasuk menjual ulang
+   APK/file aplikasi, memungut bayaran untuk mengunduh atau memasangnya, atau memasukkannya ke produk berbayar.
+3. Nama pembuat (Rahli Permata S.) dan lisensi ini tidak boleh dihapus atau diganti. Mengubah aplikasi
+   lalu mengedarkannya atas nama orang lain tidak diizinkan tanpa izin tertulis dari pembuat.
+4. Aplikasi diberikan "sebagaimana adanya" tanpa jaminan. Jadwal sholat, arah kiblat, dan suara otomatis
+   adalah alat bantu; cocokkan dengan jadwal resmi dan bimbingan guru.
+
+Jika aplikasi ini bermanfaat, mohon doakan pembuatnya:
+Semoga Allah membalas kebaikan Rahli Permata S. dan keluarganya, memberkahi ilmu dan rezekinya,
+serta menjadikan aplikasi ini amal jariyah. Aamiin.
+
+PIHAK KETIGA
+- quran-json oleh Risan Bagja Pradana (CC BY-SA 4.0); teks Utsmani QuranEnc; terjemahan Kemenag RI,
+  Saheeh International; transliterasi Tanzil.net
+- alquran.cloud (terjemahan Jerman, warna tajwid); audio everyayah.com, cdn.islamic.network, quran.com
+- Open-Meteo Geocoding API (CC BY 4.0), data GeoNames
+- Font Amiri & Amiri Quran (SIL Open Font License 1.1), Lexend (SIL OFL 1.1)
+- Cuplikan takbir adzan dari pi-prayer-times oleh muhsalaa (MIT License)
+- Rekaman suara huruf hijaiyah dari proyek belajar-ngaji oleh awahids di GitHub (dirilis dengan lisensi MIT)

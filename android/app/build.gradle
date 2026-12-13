@@ -1,0 +1,50 @@
+plugins {
+    id 'com.android.application'
+}
+
+def env = System.getenv()
+
+android {
+    namespace 'com.permata.ngajiyuk'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.permata.ngajiyuk'
+        minSdk 23          // Android 6.0 ke atas
+        targetSdk 36       // syarat Google Play mulai 31 Agustus 2026
+        versionCode((env.VERSION_CODE ?: '12') as int)
+        versionName env.VERSION_NAME ?: '2.6'
+    }
+
+    signingConfigs {
+        release {
+            if (env.KEYSTORE_FILE) {
+                storeFile file(env.KEYSTORE_FILE)
+                storePassword env.KEYSTORE_PASSWORD
+                keyAlias env.KEY_ALIAS
+                keyPassword env.KEY_PASSWORD
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (env.KEYSTORE_FILE) signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+}

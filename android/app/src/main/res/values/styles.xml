@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hijau">#0E6B5C</color>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/hijau</item>
+        <item name="android:colorPrimaryDark">@color/hijau</item>
+        <item name="android:colorAccent">#F3C65A</item>
+        <item name="android:statusBarColor">@color/hijau</item>
+        <item name="android:navigationBarColor">@color/hijau</item>
+        <item name="android:windowBackground">@color/hijau</item>
+    </style>
+</resources>
