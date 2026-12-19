@@ -35,11 +35,18 @@ public class Bridge implements SensorEventListener {
     /** Jadwalkan notifikasi adzan. */
     @JavascriptInterface
     public void alarm(int id, long time, String title, String text) {
+        alarm2(id, time, title, text, null);
+    }
+
+    /** Sama seperti alarm(), dengan kanal notifikasi: null = adzan, "pengingat" = pengingat sebelum waktu sholat. */
+    @JavascriptInterface
+    public void alarm2(int id, long time, String title, String text, String channel) {
         AlarmManager am = (AlarmManager) ctx.getSystemService(Context.ALARM_SERVICE);
         if (am == null) return;
         Intent i = new Intent(ctx, Receiver.class);
         i.putExtra("t", title);
         i.putExtra("m", text);
+        if (channel != null) i.putExtra("c", channel);
         PendingIntent pi = pending(id, i);
         boolean exact = Build.VERSION.SDK_INT < 31 || am.canScheduleExactAlarms();
         if (Build.VERSION.SDK_INT >= 23) {
