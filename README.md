@@ -1,6 +1,6 @@
-# Ngaji Yuk
+# Ngajik Yuk Guys
 
-Aplikasi belajar mengaji untuk anak dan dewasa: huruf hijaiyah, Iqro' 1–6, tajwid, 30 juz dengan suara qari dan terjemahan (Indonesia, Inggris, Jerman), Juz Amma, hafalan, doa, zikir, Yasin, Tahlil, Asmaul Husna, kalender hijriah, kalkulator zakat, jadwal sholat, adzan lengkap, pengingat sebelum sholat, arah kiblat, dan masjid terdekat.
+Aplikasi belajar mengaji untuk anak dan dewasa: tuntunan wudhu & sholat dengan bimbingan langkah demi langkah, jenis-jenis sholat, huruf hijaiyah, Iqro' 1–6, tajwid, 30 juz dengan suara qari dan terjemahan (Indonesia, Inggris, Jerman), Juz Amma, hafalan, doa, zikir, Yasin, Tahlil, Asmaul Husna, kalender hijriah, kalkulator zakat, jadwal sholat, adzan lengkap, pengingat sebelum sholat, arah kiblat, dan masjid terdekat.
 
 Teks Al-Qur'an 30 juz tersimpan di aplikasi sehingga bisa dibaca tanpa internet; audio murottal bisa diunduh per surah untuk didengar offline.
 

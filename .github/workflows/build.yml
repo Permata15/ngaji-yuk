@@ -24,7 +24,7 @@ jobs:
       - name: Nomor versi otomatis
         run: |
           echo "VERSION_CODE=$((12 + GITHUB_RUN_NUMBER))" >> "$GITHUB_ENV"
-          echo "VERSION_NAME=2.7.$GITHUB_RUN_NUMBER" >> "$GITHUB_ENV"
+          echo "VERSION_NAME=2.8.$GITHUB_RUN_NUMBER" >> "$GITHUB_ENV"
 
       - uses: actions/setup-java@v5
         with:

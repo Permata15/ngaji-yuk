@@ -36,7 +36,7 @@ public class PlayService extends Service {
         Intent open = new Intent(this, MainActivity.class);
         int pf = Build.VERSION.SDK_INT >= 23 ? PendingIntent.FLAG_IMMUTABLE : 0;
         b.setSmallIcon(R.drawable.ic_stat)
-                .setContentTitle("Ngaji Yuk")
+                .setContentTitle("Ngajik Yuk Guys")
                 .setOngoing(true)
                 .setContentIntent(PendingIntent.getActivity(this, 0, open, pf));
         if (intent != null && intent.getStringExtra("m") != null) b.setContentText(intent.getStringExtra("m"));
