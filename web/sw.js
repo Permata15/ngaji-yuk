@@ -1,5 +1,5 @@
 /* Ngajik Yuk Guys service worker — © 2026 Rahli Permata S. */
-const V="ngajiyuk-v2.9",SHELL=["./","index.html","quran.js","adzan_makkah.mp3","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
+const V="ngajiyuk-v3.0",SHELL=["./","index.html","quran.js","adzan_makkah.mp3","pose/berdiri.webp","pose/duduk.webp","pose/itidal.webp","pose/ruku.webp","pose/salam.webp","pose/sujud.webp","pose/takbir.webp","pose/tasyahud.webp","bs/akhir.mp3","bs/duduk.mp3","bs/fatihah.mp3","bs/iftitah.mp3","bs/itidal.mp3","bs/ruku.mp3","bs/salam.mp3","bs/shalawat.mp3","bs/sujud.mp3","bs/taawudz.mp3","bs/takbir.mp3","bs/tasyahud.mp3","ibu_suara.mp3","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!=="ngajiyuk-data").map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener("fetch",e=>{const r=e.request;if(r.method!=="GET")return;const u=new URL(r.url);
