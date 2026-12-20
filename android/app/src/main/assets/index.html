@@ -1103,14 +1103,15 @@ ul.tips li {
 }
 
 #kbuddy {
-  left: 10px;
-  bottom: calc(84px + env(safe-area-inset-bottom));
+  left: 6px;
+  bottom: calc(92px + env(safe-area-inset-bottom));
   z-index: 60;
+  opacity: .95;
   filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .25));
   background: none;
   border: 0;
-  width: 64px;
-  height: 76px;
+  width: 44px;
+  height: 54px;
   padding: 0;
   position: fixed;
 }
@@ -1451,6 +1452,595 @@ body.kids .tpb:nth-child(2n) {
 #tpdone.glow {
   animation: 1s ease-in-out infinite tpulse;
   box-shadow: 0 0 0 4px #ffd43b;
+}
+
+.tpjl {
+  gap: 10px;
+  display: grid;
+}
+
+.tpj {
+  color: inherit;
+  border-left: 6px solid var(--c);
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  display: flex;
+}
+
+.tpjn {
+  color: #fff;
+  background: var(--c);
+  border-radius: 14px;
+  flex: 0 0 46px;
+  place-items: center;
+  height: 46px;
+  font: 900 22px system-ui;
+  display: grid;
+  box-shadow: 0 4px rgba(0, 0, 0, .15);
+}
+
+.tpj .lvbar {
+  display: block;
+}
+
+.tpjar {
+  color: var(--pri);
+  flex: none;
+  font-size: 22px;
+}
+
+.tpwide .tps {
+  min-width: 0;
+}
+
+.tpw .ar, .tpa .ar {
+  font-size: 34px;
+}
+
+.tpa {
+  text-align: center;
+  flex: 1;
+}
+
+.tpa small {
+  font-size: 12px;
+}
+
+.tpsy {
+  flex-wrap: wrap;
+}
+
+.tpb .tpsn {
+  text-align: center;
+  margin: 6px 0;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.tpmush {
+  padding: 16px 14px;
+}
+
+.tpbsm {
+  text-align: center;
+  color: var(--pri);
+  margin: 0 0 6px;
+  font-size: 26px;
+}
+
+.tpflow {
+  font-size: calc(var(--arfs, 30px)*1.05);
+  text-align: justify;
+  margin: 0;
+  line-height: 2.3;
+}
+
+.tpay {
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 2px;
+  transition: background .2s;
+}
+
+.tpay.on {
+  background: linear-gradient(135deg, #ffe066, #ffc078);
+}
+
+.tpay.turn {
+  background: color-mix(in srgb,var(--acc) 30%,transparent);
+}
+
+.tpno2 {
+  border: 2px solid var(--pri);
+  min-width: 1.6em;
+  height: 1.6em;
+  color: var(--pri);
+  vertical-align: middle;
+  border-radius: 50%;
+  place-items: center;
+  font-family: system-ui, sans-serif;
+  font-size: .55em;
+  font-weight: 800;
+  display: inline-grid;
+}
+
+.tplat {
+  font-size: 14px;
+}
+
+.tpcert {
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  border-radius: 24px;
+  margin: 14px 0;
+  padding: 10px;
+}
+
+.tpc-in {
+  text-align: center;
+  color: #3d2c00;
+  background: #fffdf6;
+  border: 3px dashed rgba(255, 255, 255, .9);
+  border-radius: 18px;
+  padding: 22px 16px;
+}
+
+.tpnm {
+  text-align: center;
+  color: #d9480f;
+  background: none;
+  border: 0;
+  border-bottom: 3px solid #f08c00;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  font: 800 24px system-ui;
+}
+
+.tpc-st {
+  font-size: 28px;
+}
+
+.imtw {
+  padding: 6px;
+  overflow-x: auto;
+}
+
+.imt {
+  border-collapse: collapse;
+  text-align: center;
+  white-space: nowrap;
+  width: 100%;
+  font-size: 12.5px;
+}
+
+.imt th {
+  background: var(--pri);
+  color: #fff;
+  padding: 7px 5px;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+}
+
+.imt td {
+  border-bottom: 1px solid var(--line);
+  padding: 6px 5px;
+}
+
+.imt td small {
+  opacity: .6;
+  font-size: 10px;
+  display: block;
+}
+
+.imt td.hl {
+  color: var(--pri);
+  font-weight: 800;
+}
+
+.imt tr.now td {
+  background: color-mix(in srgb,var(--acc) 22%,transparent);
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .imt, .imt * {
+    visibility: visible;
+  }
+
+  .imt {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}
+
+.gmgrid, .ilgrid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  display: grid;
+}
+
+.gmcard, .ilcard {
+  color: #fff;
+  background: var(--c);
+  border-radius: 22px;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px;
+  text-decoration: none;
+  display: flex;
+  position: relative;
+  box-shadow: 0 6px rgba(0, 0, 0, .15);
+}
+
+.gmcard small, .ilcard small {
+  opacity: .9;
+  font-size: 12px;
+}
+
+.gmi, .ile {
+  font-size: 38px;
+}
+
+.gmcard i {
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 800;
+  position: absolute;
+  top: 10px;
+  right: 12px;
+}
+
+body.kids .gmi {
+  animation: 2.6s ease-in-out infinite bob;
+  display: inline-block;
+}
+
+.gmbar {
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  font-size: 14px;
+  display: flex;
+}
+
+.gmsky {
+  background: linear-gradient(#bde0fe, #e7f5ff);
+  border-radius: 24px;
+  height: 360px;
+  position: relative;
+  overflow: hidden;
+}
+
+.gmbl {
+  left: var(--x);
+  background: radial-gradient(circle at 30% 30%,rgba(255, 255, 255, .6),transparent 35%),var(--c);
+  color: #fff;
+  width: 80px;
+  height: 96px;
+  animation: fly 6s linear var(--d) infinite;
+  border: 0;
+  border-radius: 50% 50% 48% 48%;
+  position: absolute;
+  bottom: -120px;
+  box-shadow: inset -6px -8px rgba(0, 0, 0, .12);
+}
+
+.gmbl:after {
+  content: "";
+  background: #888;
+  width: 2px;
+  height: 26px;
+  position: absolute;
+  bottom: -26px;
+  left: 50%;
+}
+
+.gmbl .ar {
+  font-size: 40px;
+  line-height: 1.6;
+}
+
+@keyframes fly {
+  0% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(-500px);
+  }
+}
+
+.gmbl.pop {
+  animation: .4s forwards popb;
+}
+
+@keyframes popb {
+  to {
+    opacity: 0;
+    transform: scale(1.8);
+  }
+}
+
+.shake {
+  animation: .5s wig;
+}
+
+.gmmsg {
+  text-align: center;
+  min-height: 26px;
+  margin: 8px 0;
+  font-weight: 800;
+}
+
+.gmmem {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  display: grid;
+}
+
+.gmc {
+  aspect-ratio: 3 / 4;
+  font: inherit;
+  perspective: 600px;
+  background: none;
+  border: 0;
+  border-radius: 16px;
+  padding: 0;
+  position: relative;
+}
+
+.gmc > span {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: 16px;
+  place-items: center;
+  transition: transform .4s;
+  display: grid;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.gmcb {
+  color: #fff;
+  background: linear-gradient(135deg, #845ef7, #f06595);
+  font: 900 28px system-ui;
+}
+
+.gmcf {
+  background: var(--card);
+  border: 2px solid var(--line);
+  transform: rotateY(180deg);
+}
+
+.gmcf .ar {
+  font-size: 36px;
+}
+
+.gmc.up .gmcb {
+  transform: rotateY(180deg);
+}
+
+.gmc.up .gmcf {
+  transform: rotateY(0);
+}
+
+.gmc.done .gmcf {
+  background: #d3f9d8;
+  border-color: #40c057;
+}
+
+.gmq {
+  text-align: center;
+}
+
+.gmq .ar {
+  color: var(--pri);
+  font-size: 96px;
+  line-height: 1.6;
+}
+
+.gmopts {
+  justify-content: center;
+  gap: 10px;
+  display: flex;
+}
+
+.gmop {
+  min-width: 80px;
+  font-size: 20px;
+}
+
+.gmok {
+  animation: .5s cheer;
+  color: #fff !important;
+  background: #40c057 !important;
+}
+
+.gmno {
+  animation: .5s wig;
+}
+
+.gmans {
+  text-align: center;
+  min-height: 70px;
+  font-size: 30px;
+  line-height: 1.8;
+}
+
+.gmpcs {
+  direction: rtl;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  display: flex;
+}
+
+.gmpc {
+  background: color-mix(in srgb,var(--acc) 25%,var(--card));
+  box-shadow: 0 4px 0 color-mix(in srgb,var(--acc) 50%,transparent);
+  border: 0;
+  border-radius: 14px;
+  padding: 8px 14px;
+  font-size: 28px;
+}
+
+.gmpc.used {
+  opacity: .25;
+}
+
+.gmtrain {
+  direction: rtl;
+  justify-content: center;
+  gap: 6px;
+  margin: 20px 0;
+  transition: transform 1.5s ease-in;
+  display: flex;
+}
+
+.gmtrain.go {
+  transform: translateX(-120%);
+}
+
+.gmwag {
+  background: #ffd8a8;
+  border-radius: 12px;
+  flex-direction: column;
+  align-items: center;
+  min-width: 46px;
+  padding: 6px;
+  font-size: 22px;
+  display: flex;
+}
+
+.gmwag b {
+  font-size: 28px;
+}
+
+.gmwag.ok {
+  background: #b2f2bb;
+}
+
+.gmfin {
+  text-align: center;
+}
+
+.gmstar {
+  font-size: 40px;
+}
+
+.ile2 {
+  font-size: 44px;
+}
+
+.ilit {
+  border-left: 6px solid var(--c);
+}
+
+.ilsir {
+  margin-left: 14px;
+  position: relative;
+}
+
+.ilsir:before {
+  content: "";
+  background: var(--c);
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  position: absolute;
+  top: 18px;
+  left: -14px;
+}
+
+.lglist {
+  gap: 10px;
+  display: grid;
+}
+
+.lgc {
+  color: inherit;
+  border-left: 6px solid var(--c);
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  display: flex;
+}
+
+.lge {
+  font-size: 32px;
+}
+
+.lgpl {
+  background: var(--c);
+  color: #fff;
+  border-radius: 50%;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  display: grid;
+}
+
+.lgstage {
+  background: linear-gradient(160deg,var(--c),color-mix(in srgb,var(--c) 40%,#1a1a2e));
+  color: #fff;
+  border-radius: 24px;
+  margin: 10px 0;
+  padding: 16px;
+}
+
+.lgtitle {
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  display: flex;
+}
+
+.lge2 {
+  font-size: 40px;
+}
+
+.lgstage .bubble {
+  color: var(--ink, #222);
+}
+
+.lglyr {
+  max-height: 52vh;
+  padding: 4px 0;
+  overflow: auto;
+}
+
+.lgline {
+  opacity: .55;
+  margin: 8px 0;
+  font: 700 20px / 1.5 system-ui;
+  transition: all .3s;
+}
+
+.lgline.on {
+  opacity: 1;
+  transform-origin: 0;
+  transform: scale(1.04);
+}
+
+.lgw {
+  border-radius: 8px;
+  padding: 0 3px;
+  transition: background .15s;
+}
+
+.lgw.on {
+  color: #3d2c00;
+  background: #ffe066;
 }
 </style>
 <style>:root {
@@ -6070,6 +6660,9 @@ const STR = {
     tRek: "Rekaman suara Ibu",
     tHdh: "Stiker lucu, misi harian & level",
     tPsa: "Imsak, berbuka, niat, doa & kegiatan puasa",
+    tGm: "Main sambil belajar huruf & ayat",
+    tIl: "Rukun, nabi, sirah, fikih & adab",
+    tLg: "Nyanyi bareng lagu islami",
     tTil: "Metode Tilawati, murottal tilawah, 7 irama",
     tTata: "Tata cara wudhu & sholat, bacaan, bimbingan",
     jaMap: "Peta Petualangan",
@@ -6346,6 +6939,9 @@ const STR = {
     tRek: "Mother's voice recording",
     tHdh: "Cute stickers, daily missions & levels",
     tPsa: "Imsak, iftar, intentions, duas & fasting activities",
+    tGm: "Play while learning letters & verses",
+    tIl: "Pillars, prophets, sirah, fiqh & manners",
+    tLg: "Sing along Islamic songs",
     tTil: "Tilawati method, tilawah, 7 maqamat",
     tTata: "How to do wudu & salah, recitations, guidance",
     jaMap: "Adventure Map",
@@ -6622,6 +7218,9 @@ const STR = {
     tRek: "Aufnahme von Mutters Stimme",
     tHdh: "Süße Sticker, Tagesmissionen & Level",
     tPsa: "Imsak, Iftar, Absicht, Bittgebete & Aktivitäten",
+    tGm: "Spielend Buchstaben & Verse lernen",
+    tIl: "Säulen, Propheten, Sira, Fiqh & Benehmen",
+    tLg: "Islamische Lieder zum Mitsingen",
     tTil: "Tilawati-Methode, Tilawa, 7 Maqamat",
     tTata: "Wudu & Gebet, Rezitationen, Anleitung",
     jaMap: "Abenteuerkarte",
@@ -7417,7 +8016,7 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
     app.className = "view";
     void app.offsetWidth;
     app.className = "view";
-    ({ home: vHome2, hija: vHija2, tajwid: vTaj2, quran: vQuran2, baca: vBaca, scroll: vScroll, mur: vMur2, sholat: vSholat2, kiblat: vKiblat2, zikir: vZikir2, hadits: vHadits2, doa: vDoa2, lisensi: vLisensi2, hafal: vHafal, yasin: vYasin, tahlil: vTahlil, tatacara: vTatacara2, hadiah: vHadiah2, tilp: vTilP2, puasa: vPuasa2, tilawati: vTilawati2, unduh: vUnduh, asma: vAsma2, kalender: vKalender2, zakat: vZakat2, masjid: vMasjid2, keluarga: vKeluarga2, juzamma: vJuzAmma2, iqro: vIqro2 }[v] || vHome2)(h);
+    ({ home: vHome2, hija: vHija2, tajwid: vTaj2, quran: vQuran2, baca: vBaca, scroll: vScroll, mur: vMur2, sholat: vSholat2, kiblat: vKiblat2, zikir: vZikir2, hadits: vHadits2, doa: vDoa2, lisensi: vLisensi2, hafal: vHafal, yasin: vYasin, tahlil: vTahlil, tatacara: vTatacara2, hadiah: vHadiah2, game: vGame2, ilmu: vIlmu2, lagu: vLagu2, tilp: vTilP2, puasa: vPuasa2, tilawati: vTilawati2, unduh: vUnduh, asma: vAsma2, kalender: vKalender2, zakat: vZakat2, masjid: vMasjid2, keluarga: vKeluarga2, juzamma: vJuzAmma2, iqro: vIqro2 }[v] || vHome2)(h);
     scrollTo(0, 0);
   }, sheet2 = function(html, onClose) {
     const o = document.createElement("div");
@@ -7435,10 +8034,10 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
     return { o, close };
   }, vHome2 = function() {
     const d = /* @__PURE__ */ new Date(), seed = d.getFullYear() * 400 + d.getMonth() * 32 + d.getDate(), ds = 78 + seed % 37, da = 1 + seed * 7 % SN(ds)[4];
-    const TL = { quran: ["c3", ic("book"), "tQur"], scroll: ["c4", ic("phone"), "tScr"], hafal: ["c4", ic("rep"), "tHaf"], doa: ["c5", ic("hands"), "tDoa"], sholat: ["c3", ic("clock"), "tSho"], zikir: ["c2", ic("beads"), "tZik"], kiblat: ["c1", ic("compass"), "tKib"], hadits: ["c4", ic("book"), "tHad"], yasin: ["c1", ic("book"), "tYas"], tahlil: ["c5", ic("beads"), "tTah"], tatacara: ["c3", ic("moon"), "tTata"], rekam: ["c4", ic("ear"), "tRek"], hadiah: ["c5", ic("gift"), "tHdh"], puasa: ["c3", ic("moon"), "tPsa"], tilawati: ["c2", ic("ear"), "tTil"], asma: ["c2", ic("star"), "tAsma"], kalender: ["c3", ic("cal"), "tKal"], zakat: ["c4", ic("coin"), "tZak"], unduh: ["c1", ic("dl"), "tUnd"], masjid: ["c2", ic("map"), "tMas"], juzamma: ["c2", ic("star"), "tJa"], iqro: ["c4", "اِقْرَأْ", "tIq"], hija: ["c1", "ب", "tHija"], tajwid: ["c2", ic("ear"), "tTaj"], mur: ["c5", ic("brain"), "tMur"] };
-    const ORD = { anak: ["hadiah", "juzamma", "hija", "iqro", "tilawati", "tatacara", "puasa", "asma", "hafal", "doa", "scroll", "tajwid", "mur", "zikir", "quran"], lansia: ["tatacara", "puasa", "tilawati", "quran", "yasin", "tahlil", "asma", "kalender", "zakat", "unduh", "masjid", "iqro", "juzamma", "scroll", "sholat", "doa", "zikir", "kiblat", "hafal", "hadits", "hija"], remaja: ["tatacara", "puasa", "tilawati", "scroll", "hafal", "iqro", "juzamma", "quran", "yasin", "tahlil", "asma", "kalender", "unduh", "mur", "doa", "sholat", "zikir", "hadits", "tajwid", "hija", "kiblat"], dewasa: ["tatacara", "puasa", "tilawati", "quran", "yasin", "tahlil", "asma", "kalender", "zakat", "unduh", "masjid", "hafal", "iqro", "juzamma", "doa", "sholat", "scroll", "zikir", "kiblat", "hadits", "tajwid", "hija", "mur"] }[S.mode];
+    const TL = { quran: ["c3", ic("book"), "tQur"], scroll: ["c4", ic("phone"), "tScr"], hafal: ["c4", ic("rep"), "tHaf"], doa: ["c5", ic("hands"), "tDoa"], sholat: ["c3", ic("clock"), "tSho"], zikir: ["c2", ic("beads"), "tZik"], kiblat: ["c1", ic("compass"), "tKib"], hadits: ["c4", ic("book"), "tHad"], yasin: ["c1", ic("book"), "tYas"], tahlil: ["c5", ic("beads"), "tTah"], tatacara: ["c3", ic("moon"), "tTata"], rekam: ["c4", ic("ear"), "tRek"], hadiah: ["c5", ic("gift"), "tHdh"], game: ["c1", ic("star"), "tGm"], ilmu: ["c3", ic("book"), "tIl"], lagu: ["c4", ic("ear"), "tLg"], puasa: ["c3", ic("moon"), "tPsa"], tilawati: ["c2", ic("ear"), "tTil"], asma: ["c2", ic("star"), "tAsma"], kalender: ["c3", ic("cal"), "tKal"], zakat: ["c4", ic("coin"), "tZak"], unduh: ["c1", ic("dl"), "tUnd"], masjid: ["c2", ic("map"), "tMas"], juzamma: ["c2", ic("star"), "tJa"], iqro: ["c4", "اِقْرَأْ", "tIq"], hija: ["c1", "ب", "tHija"], tajwid: ["c2", ic("ear"), "tTaj"], mur: ["c5", ic("brain"), "tMur"] };
+    const ORD = { anak: ["game", "hadiah", "juzamma", "lagu", "hija", "iqro", "tilawati", "tatacara", "puasa", "asma", "hafal", "doa", "scroll", "tajwid", "mur", "zikir", "quran"], lansia: ["tatacara", "puasa", "tilawati", "quran", "yasin", "tahlil", "asma", "kalender", "zakat", "unduh", "masjid", "iqro", "juzamma", "scroll", "sholat", "doa", "zikir", "kiblat", "hafal", "hadits", "hija", "ilmu"], remaja: ["tatacara", "puasa", "tilawati", "scroll", "hafal", "iqro", "juzamma", "quran", "yasin", "tahlil", "asma", "kalender", "unduh", "mur", "doa", "sholat", "zikir", "hadits", "tajwid", "hija", "kiblat", "ilmu", "game", "lagu"], dewasa: ["tatacara", "puasa", "tilawati", "quran", "yasin", "tahlil", "asma", "kalender", "zakat", "unduh", "masjid", "hafal", "iqro", "juzamma", "doa", "sholat", "scroll", "zikir", "kiblat", "hadits", "tajwid", "hija", "mur", "ilmu"] }[S.mode];
     const tiles = ORD.map((k) => [k, TL[k][0], TL[k][1], L(TL[k][2])]);
-    const nm = (k) => k === "hafal" ? L("hafalT") : k === "yasin" ? "Yasin" : k === "tahlil" ? "Tahlil" : k === "tatacara" ? SHT("t") : k === "rekam" ? AUT("fam") : k === "hadiah" ? KD("page") : k === "puasa" ? PST("t") : k === "tilawati" ? AUT("til") : k === "asma" ? FT("asma") : k === "kalender" ? FT("kal") : k === "zakat" ? FT("zak") : k === "unduh" ? FT("und") : k === "masjid" ? FT("masjid") : k === "juzamma" ? L("jaT") : k === "iqro" ? "Iqro' 1–6" : L(k);
+    const nm = (k) => k === "hafal" ? L("hafalT") : k === "yasin" ? "Yasin" : k === "tahlil" ? "Tahlil" : k === "tatacara" ? SHT("t") : k === "rekam" ? AUT("fam") : k === "hadiah" ? KD("page") : k === "game" ? GMT("t") : k === "ilmu" ? ILT("t") : k === "lagu" ? LGT("t") : k === "puasa" ? PST("t") : k === "tilawati" ? AUT("til") : k === "asma" ? FT("asma") : k === "kalender" ? FT("kal") : k === "zakat" ? FT("zak") : k === "unduh" ? FT("und") : k === "masjid" ? FT("masjid") : k === "juzamma" ? L("jaT") : k === "iqro" ? "Iqro' 1–6" : L(k);
     app.innerHTML = '<section class="hero">\n  <div><div class="hi">'.concat(esc(L("hi")), " · السَّلَامُ عَلَيْكُمْ</div><h1>").concat(esc(L(S.mode === "anak" ? "heroKid" : S.mode === "lansia" ? "heroOld" : S.mode === "remaja" ? "heroTeen" : "heroT")), "</h1><p>").concat(esc(L(S.mode === "anak" ? "heroKidS" : "heroS")), '</p>\n  <div class="row"><a class="btn a" href="#').concat(S.mode === "anak" ? "hija" : "quran", '">').concat(ic(S.mode === "anak" ? "star" : "book")).concat(esc(L(S.mode === "anak" ? "hija" : "quran")), '</a><a class="btn glass" href="#hafal">').concat(ic("rep")).concat(esc(L("hafalT")), '</a></div></div>\n  <div class="orn"><svg class="r2" viewBox="0 0 200 200"><g fill="none" stroke="rgba(243,198,90,.55)" stroke-width="1.5"><path d="M100 8l26 66 66 26-66 26-26 66-26-66-66-26 66-26z"/><rect x="38" y="38" width="124" height="124" transform="rotate(45 100 100)"/></g></svg>\n  <svg class="r1" viewBox="0 0 200 200"><g fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.2"><circle cx="100" cy="100" r="88" stroke-dasharray="4 7"/><rect x="45" y="45" width="110" height="110"/><rect x="45" y="45" width="110" height="110" transform="rotate(45 100 100)"/></g></svg>\n  <div class="glyph">ٱقْرَأْ</div></div></section>\n <a class="card kelcard" href="#keluarga"><span class="kic">').concat(ic("hands"), "</span><span><b>").concat(esc(KT("t")), '</b><br><span class="sm mut">Almarhum Sasmirto bin Sofyan · Almarhumah Nelmawita binti Nazirrudin · ').concat(esc(KT("kel")), " ›</span></span></a>\n ").concat(homeIbadah2(), '\n <div class="stats stg"').concat(S.mode === "lansia" ? " hidden" : "", ">").concat([[streak2(), L("streak")], [P.played, L("played")], [Object.keys(P.hf).length, L("memo")], [P.pts, L("pts")]].map(([b, s]) => '<div class="card stat"><b>'.concat(b, "</b><span>").concat(esc(s), "</span></div>")).join(""), "</div>\n ").concat(P.last ? "<h2>".concat(esc(L("cont")), '</h2><button class="card srow" style="width:100%" id="contBtn"><span class="num">').concat(P.last.s, '</span><span class="t"><b>').concat(esc(sName(P.last.s)), "</b><small>").concat(esc(L("ayat")), " ").concat(P.last.a, '</small></span><span class="ar">').concat(esc(SN(P.last.s)[0]), "</span></button>") : "", "\n <h2>").concat(esc(L("today")), '</h2><div class="card dayv" id="dayv"><div class="spin"></div></div>\n <h2>').concat(esc(L("explore")), '</h2><div class="tiles stg').concat(S.mode === "lansia" ? " big" : "").concat(S.mode === "anak" ? " kid" : "", '">').concat(tiles.map(([h, c, g, s]) => '<a class="card tile" href="#'.concat(h, '" style="text-decoration:none;color:inherit"><span class="ic ').concat(c, '">').concat(g, "</span><span><b>").concat(esc(nm(h)), "</b><span>").concat(esc(s), "</span></span></a>")).join(""), '</div>\n <button class="card themebar" id="thb">').concat(ic("palette"), "<span><b>").concat(esc(L("theme")), ": ").concat(esc((THEMES[S.theme] || THEMES.zamrud).n[LI()]), '</b><br><span class="sm mut">').concat(esc(L("whoUses")), ": ").concat(esc(MODES[S.mode][LI()]), '</span></span><span class="sw-dots">').concat(["zamrud", "neon", "galaksi", "senja", "pelangi"].map((k) => '<i style="background:linear-gradient(135deg,'.concat(THEMES[k].v.h1, ",").concat(THEMES[k].v.h3, ')"></i>')).join(""), '</span></button>\n <div class="row" style="justify-content:center;margin-top:20px">').concat(mascot, '</div>\n <a class="card foot" href="#lisensi"><span>© 2026 <b>Rahli Permata S.</b> · ').concat(esc(L("free")), '</span><span class="sm mut">').concat(esc(L("pray")), " ›</span></a>");
     stopTick();
     tickT = setInterval(() => {
@@ -9221,19 +9820,28 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
         b._t = setTimeout(() => t.hidden = true, 2600);
       };
     }
-  }, tpPage2 = function(n) {
-    const nw = n === 1 ? [0, 1] : [n], known = Array.from({ length: n + 1 }, (_, i) => i);
-    let seed = n * 7919 + 13;
-    const r = (m) => {
+  }, tpRand2 = function(seed) {
+    return (m) => {
       seed = seed * 1103515245 + 12345 & 2147483647;
       return seed % m;
     };
-    const pick = () => known[r(known.length)], N = () => nw[r(nw.length)];
-    const pats = [[N, N, 0], [N, pick, 0], [pick, N, 0], [N, pick, N], [pick, N, pick], [N, N, pick], [pick, pick, N, N], [N, pick, N, pick]];
-    const lines = pats.map((p) => p.filter(Boolean).map((f) => f()));
-    return { nw, lines };
-  }, tpSay2 = function(i) {
-    const s = TP_L[i][0], N = window.Native;
+  }, tpJ12 = function(n) {
+    const nw = n === 1 ? [0, 1] : [n], known = Array.from({ length: n + 1 }, (_, i) => i), r = tpRand2(n * 7919 + 13), pk = () => known[r(known.length)], N = () => nw[r(nw.length)];
+    const pats = [[N, N], [N, pk], [pk, N], [N, pk, N], [pk, N, pk], [N, N, pk], [pk, pk, N, N], [N, pk, N, pk]];
+    return { nw: nw.map((i) => [i, "a"]), lines: pats.map((p) => p.map((f) => ({ k: "s", li: f(), h: "a" }))) };
+  }, tpWords2 = function(lv, sec) {
+    const W = typeof IQ_LV !== "undefined" && IQ_LV[lv] || [], P2 = [];
+    for (let i = 0; i < W.length; i += 8) {
+      const ws = W.slice(i, i + 8).map((w) => ({ k: "w", ar: w[0], s: w[1], a: w[2], w: w[3] }));
+      P2.push({ sec, lines: [ws.slice(0, 4), ws.slice(4, 8)].filter((x) => x.length) });
+    }
+    return P2;
+  }, tpData2 = function() {
+    if (TPJ) return TPJ;
+    TPJ = [Array.from({ length: 27 }, (_, i) => tpJ12(i + 1)), TP_J2, [...tpWords2(2, "sam"), ...tpWords2(3, "mad")], [...tpWords2(4, "suk"), ...tpWords2(5, "tas")], TP_J5(), TP_J6S.map((s) => ({ sur: s }))];
+    return TPJ;
+  }, tpTTS2 = function(s) {
+    const N = window.Native;
     if (N && N.speak) {
       try {
         N.speak(s);
@@ -9255,29 +9863,77 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
   }, tpStop2 = function() {
     tpRun = 0;
     try {
+      stopAudio2();
+    } catch (e) {
+    }
+    try {
       ttsStop2();
     } catch (e) {
     }
-    $$(".tps.on").forEach((x) => x.classList.remove("on"));
+    $$(".tps.on,.tpay.on").forEach((x) => x.classList.remove("on"));
+    $$(".turn").forEach((x) => x.classList.remove("turn"));
     const b = $("#tpmsg");
     if (b) b.textContent = "";
     $$("[data-tpgo]").forEach((b2) => b2.classList.remove("on"));
+  }, tpTok2 = function(t, id, nw) {
+    if (t.k === "s") return '<button class="tps'.concat(nw ? " nw" : "", '" data-id="').concat(id, '"><span class="ar">').concat(tpAr(t.li, t.h), "</span><small>").concat(esc(tpLa(t.li, t.h)), "</small></button>");
+    if (t.k === "w") return '<button class="tps tpw" data-id="'.concat(id, '"><span class="ar">').concat(esc(t.ar), "</span></button>");
+    return '<button class="tps tpa" data-id="'.concat(id, '"><span class="ar">').concat(esc(t.ar), "</span><small>").concat(esc(sName(t.s)), " · ").concat(t.a, "</small></button>");
   }, vTilP2 = function(h) {
-    const m = h && h.match(/^tilp-(\d+)/);
     tpStop2();
+    h = h || "tilp";
+    let m = h.match(/^tilp-(\d+)$/);
+    if (m) {
+      location.replace("#tilp-j1-" + m[1]);
+      return;
+    }
+    const D = tpData2();
+    m = h.match(/^tilp-j(\d)(?:-(\d+))?/);
+    if (h === "tilp-cert") return tpCert2();
     if (!m) {
-      const done = Object.keys(TPS.done).length;
-      app.innerHTML = "".concat(lnTabs("tilawati"), '<section class="rhead tprh"><div class="ar">أَ بَ تَ</div><b>').concat(esc(TPT("t")), "</b><br><small>").concat(esc(TPT("s")), "</small></section>\n  ").concat(typeof kidHello2 === "function" ? kidHello2() : "", '\n  <p class="sm mut">⭐ ').concat(done, " / ").concat(TP_PAGES, '</p><div class="tpgrid">').concat(Array.from({ length: TP_PAGES }, (_, i) => {
-        const n2 = i + 1, p2 = tpPage2(n2);
-        return '<a class="tpb'.concat(TPS.done[n2] ? " ok" : "", '" href="#tilp-').concat(n2, '" style="--c:').concat(JCOL[i % 8], '"><span class="ar">').concat(p2.nw.map((x) => TP_L[x][0]).join(" "), "</span><small>").concat(esc(TPT("pg")), " ").concat(n2).concat(TPS.done[n2] ? " ⭐" : "", "</small></a>");
+      const tot = D.reduce((a, p2) => a + p2.length, 0), dn = D.reduce((a, p2, j2) => a + tpDoneJ(j2 + 1), 0);
+      app.innerHTML = "".concat(lnTabs("tilawati"), '<section class="rhead tprh"><div class="ar">تِلَاوَتِيْ</div><b>').concat(esc(TPT("t")), "</b><br><small>").concat(esc(TPT("s")), "</small></section>\n  ").concat(typeof kidHello2 === "function" ? kidHello2() : "", '\n  <div class="card"><div class="row" style="justify-content:space-between"><b>⭐ ').concat(dn, " / ").concat(tot, " ").concat(esc(TPT("prog")), "</b>").concat(dn === tot ? '<a class="btn a sm2" href="#tilp-cert">🎓 '.concat(esc(TPT("cert")), "</a>") : "", '</div><div class="lvbar"><i style="width:').concat(Math.round(dn / tot * 100), '%"></i></div></div>\n  <div class="tpjl">').concat(TPT("J").map((x, j2) => {
+        const d = tpDoneJ(j2 + 1), t = D[j2].length;
+        return '<a class="card tpj" href="#tilp-j'.concat(j2 + 1, '" style="--c:').concat(JCOL[j2 * 2 % 8], '"><span class="tpjn">').concat(j2 + 1, '</span><span style="flex:1;min-width:0"><b>').concat(esc(TPT("jil")), " ").concat(j2 + 1, " · ").concat(esc(x[0]), '</b><br><small class="mut">').concat(esc(x[2]), '</small><span class="lvbar"><i style="width:').concat(Math.round(d / t * 100), '%"></i></span><small>').concat(d, "/").concat(t, '</small></span><span class="ar tpjar">').concat(esc(x[1]), "</span></a>");
       }).join(""), '</div>\n  <p class="sm mut" style="margin-top:10px">').concat(esc(TPT("note")), "</p>");
       return;
     }
-    const n = Math.max(1, Math.min(TP_PAGES, +m[1])), p = tpPage2(n);
-    app.innerHTML = '<div class="row" style="justify-content:space-between;align-items:center"><a class="btn g sm2" href="#tilp">'.concat(ic("back")).concat(esc(TPT("back")), "</a><b>").concat(esc(TPT("pg")), " ").concat(n, " / ").concat(TP_PAGES, '</b></div>\n <div class="card tpnew"><small>').concat(esc(TPT("newL")), '</small><div class="tpnl">').concat(p.nw.map((i) => '<button class="tpbig" data-tpl="'.concat(i, '"><span class="ar">').concat(TP_L[i][0], "</span><b>").concat(esc(TP_L[i][2]), "</b><small>").concat(esc(TP_L[i][1]), "</small></button>")).join(""), "</div></div>\n ").concat(typeof kidHello2 === "function" ? kidHello2(TPT("tap")) : "", '\n <div class="card tppage">').concat(p.lines.map((ln, li) => '<div class="tpline" data-li="'.concat(li, '"><span class="tpno">').concat(li + 1, '</span><div class="tpsy">').concat(ln.map((x, k) => '<button class="tps'.concat(p.nw.includes(x) ? " nw" : "", '" data-tpl="').concat(x, '" data-k="').concat(li, "-").concat(k, '"><span class="ar">').concat(TP_L[x][0], "</span><small>").concat(esc(TP_L[x][1]), "</small></button>")).join(""), "</div></div>")).join(""), '</div>\n <div class="tpmsg" id="tpmsg"></div>\n <div class="row tpctl"><button class="btn a" data-tpgo="play">').concat(ic("play")).concat(esc(TPT("play")), '</button><button class="btn g" data-tpgo="tir">🦜 ').concat(esc(TPT("tir")), '</button><button class="btn g" id="tpst">').concat(ic("stop")).concat(esc(TPT("stop")), '</button></div>\n <div class="tabs" style="justify-content:center">').concat([[1300, "slow"], [900, "mid"], [650, "fast"]].map(([v, k]) => '<button class="tab'.concat(TPS.beat === v ? " on" : "", '" data-beat="').concat(v, '">').concat(esc(TPT(k)), "</button>")).join(""), '</div>\n <button class="btn a" id="tpdone" style="width:100%;margin-top:10px">').concat(TPS.done[n] ? "⭐ " : "").concat(esc(TPT("done")), "</button>\n ").concat(n < TP_PAGES ? '<a class="btn g" href="#tilp-'.concat(n + 1, '" style="width:100%;margin-top:8px">').concat(esc(TPT("next")), " ›</a>") : "");
-    $$("[data-tpl]").forEach((b) => b.onclick = () => {
+    const j = +m[1], pages = D[j - 1] || [];
+    if (!m[2]) {
+      app.innerHTML = '<div class="row" style="justify-content:space-between;align-items:center"><a class="btn g sm2" href="#tilp">'.concat(ic("back")).concat(esc(TPT("back")), "</a><b>").concat(esc(TPT("jil")), " ").concat(j, '</b></div>\n  <section class="rhead tprh"><div class="ar">').concat(esc(TPT("J")[j - 1][1]), "</div><b>").concat(esc(TPT("jil")), " ").concat(j, " · ").concat(esc(TPT("J")[j - 1][0]), "</b><br><small>").concat(esc(TPT("J")[j - 1][2]), "</small></section>\n  ").concat(j === 5 ? '<a class="card prow" href="#tajwid"><span class="pic">'.concat(ic("book"), '</span><b style="flex:1">').concat(esc(TPT("taj")), "</b>›</a>") : "", '\n  <div class="tpgrid">').concat(pages.map((p2, i) => {
+        const n2 = i + 1, ok = TPS.done[tpKey(j, n2)];
+        let lab;
+        if (j === 1) lab = p2.nw.map((x) => tpAr(x[0], "a")).join(" ");
+        else if (j === 2) lab = p2.nw.slice(0, 3).map((x) => tpAr(x[0], x[1])).join(" ");
+        else if (j === 6) lab = esc(sName(p2.sur));
+        else lab = esc(p2.lines[0][0].ar.split(" ").slice(0, 2).join(" "));
+        return '<a class="tpb'.concat(ok ? " ok" : "", '" href="#tilp-j').concat(j, "-").concat(n2, '" style="--c:').concat(JCOL[i % 8], '"><span class="ar').concat(j === 6 ? " tpsn" : "", '">').concat(lab, "</span><small>").concat(j === 6 ? p2.sur + " · " : "").concat(esc(TPT("pg")), " ").concat(n2).concat(ok ? " ⭐" : "", "</small></a>");
+      }).join(""), "</div>");
+      return;
+    }
+    const n = Math.max(1, Math.min(pages.length, +m[2])), p = pages[n - 1];
+    if (!p) {
+      location.hash = "tilp";
+      return;
+    }
+    if (j === 6) return tpSurah2(j, n, p.sur);
+    const toks = [];
+    p.lines.forEach((ln, li) => ln.forEach((t, k) => toks.push({ t, li, id: li + "-" + k })));
+    const nwSet = new Set((p.nw || []).map((x) => x[0] + x[1]));
+    app.innerHTML = '<div class="row" style="justify-content:space-between;align-items:center"><a class="btn g sm2" href="#tilp-j'.concat(j, '">').concat(ic("back")).concat(esc(TPT("jil")), " ").concat(j, "</a><b>").concat(esc(TPT("pg")), " ").concat(n, " / ").concat(pages.length, "</b></div>\n ").concat(p.nw ? '<div class="card tpnew"><small>'.concat(esc(p.sec ? TPT("sec")[p.sec] : TPT("newL")), '</small><div class="tpnl">').concat(p.nw.map((x) => '<button class="tpbig" data-nw="'.concat(x[0], "-").concat(x[1], '"><span class="ar">').concat(tpAr(x[0], x[1]), "</span><b>").concat(esc(TP_L[x[0]][2]), "</b><small>").concat(esc(tpLa(x[0], x[1])), "</small></button>")).join(""), "</div></div>") : p.sec ? '<div class="card tpnew"><b>'.concat(esc(TPT("sec")[p.sec]), "</b></div>") : "", "\n ").concat(typeof kidHello2 === "function" ? kidHello2(TPT("tap")) : "", '\n <div class="card tppage').concat(j >= 3 ? " tpwide" : "", '">').concat(p.lines.map((ln, li) => '<div class="tpline" data-li="'.concat(li, '"><span class="tpno">').concat(li + 1, '</span><div class="tpsy">').concat(ln.map((t, k) => tpTok2(t, li + "-" + k, t.k === "s" && nwSet.has(t.li + t.h))).join(""), "</div></div>")).join(""), '</div>\n <div class="tpmsg" id="tpmsg"></div>\n <div class="row tpctl"><button class="btn a" data-tpgo="play">').concat(ic("play")).concat(esc(TPT("play")), '</button><button class="btn g" data-tpgo="tir">🦜 ').concat(esc(TPT("tir")), '</button><button class="btn g" id="tpst">').concat(ic("stop")).concat(esc(TPT("stop")), "</button></div>\n ").concat(j <= 2 ? '<div class="tabs" style="justify-content:center">'.concat([[1300, "slow"], [900, "mid"], [650, "fast"]].map(([v, k]) => '<button class="tab'.concat(TPS.beat === v ? " on" : "", '" data-beat="').concat(v, '">').concat(esc(TPT(k)), "</button>")).join(""), "</div>") : "", '\n <button class="btn a" id="tpdone" style="width:100%;margin-top:10px">').concat(TPS.done[tpKey(j, n)] ? "⭐ " : "").concat(esc(TPT("done")), "</button>\n ").concat(n < pages.length ? '<a class="btn g" href="#tilp-j'.concat(j, "-").concat(n + 1, '" style="width:100%;margin-top:8px">').concat(esc(TPT("next")), " ›</a>") : j < 6 ? '<a class="btn g" href="#tilp-j'.concat(j + 1, '" style="width:100%;margin-top:8px">').concat(esc(TPT("nextJ")), " ›</a>") : "");
+    const byId = (id) => toks.find((x) => x.id === id).t;
+    $$(".tps").forEach((b) => b.onclick = async () => {
       if (tpRun) return;
-      tpSay2(+b.dataset.tpl);
+      b.classList.add("on");
+      try {
+        await tpSay(byId(b.dataset.id));
+      } catch (e) {
+      }
+      b.classList.remove("on");
+    });
+    $$("[data-nw]").forEach((b) => b.onclick = () => {
+      const [li, h2] = b.dataset.nw.split("-");
+      tpTTS2(tpAr(+li, h2));
       b.classList.remove("hop");
       void b.offsetWidth;
       b.classList.add("hop");
@@ -9295,50 +9951,506 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
       }
       const mode = b.dataset.tpgo, my = tpRun = Date.now();
       b.classList.add("on");
-      const wait2 = (ms) => new Promise((r) => setTimeout(r, ms));
-      for (let li = 0; li < p.lines.length && tpRun === my; li++) {
-        const row = $('.tpline[data-li="'.concat(li, '"]'));
-        row && row.scrollIntoView({ block: "center", behavior: "smooth" });
-        $("#tpmsg").textContent = "👂";
-        for (let k = 0; k < p.lines[li].length && tpRun === my; k++) {
-          const c = $('[data-k="'.concat(li, "-").concat(k, '"]'));
+      try {
+        for (let li = 0; li < p.lines.length && tpRun === my; li++) {
+          const row = $('.tpline[data-li="'.concat(li, '"]'));
+          row && row.scrollIntoView({ block: "center", behavior: "smooth" });
+          $("#tpmsg").textContent = "👂";
+          let dur = 0;
+          for (let k = 0; k < p.lines[li].length && tpRun === my; k++) {
+            const c = $('[data-id="'.concat(li, "-").concat(k, '"]'));
+            $$(".tps.on").forEach((x) => x.classList.remove("on"));
+            c && c.classList.add("on");
+            const d = await tpSay(p.lines[li][k]);
+            dur += d || TPS.beat;
+            if (j >= 3) await tpWait(250);
+          }
           $$(".tps.on").forEach((x) => x.classList.remove("on"));
-          c && c.classList.add("on");
-          tpSay2(p.lines[li][k]);
-          await wait2(TPS.beat);
+          if (mode === "tir" && tpRun === my) {
+            $("#tpmsg").textContent = TPT("your");
+            row && row.classList.add("turn");
+            await tpWait(Math.min(2e4, dur * 1.15 + 800));
+            row && row.classList.remove("turn");
+          } else await tpWait(400);
         }
-        $$(".tps.on").forEach((x) => x.classList.remove("on"));
-        if (mode === "tir" && tpRun === my) {
-          $("#tpmsg").textContent = TPT("your");
-          row && row.classList.add("turn");
-          await wait2(TPS.beat * p.lines[li].length + 900);
-          row && row.classList.remove("turn");
-        } else await wait2(TPS.beat * 0.6);
+      } catch (e) {
       }
       if (tpRun === my) {
         tpStop2();
-        if (mode === "tir") $("#tpdone").classList.add("glow");
+        $("#tpdone").classList.add("glow");
       }
     });
-    $("#tpdone").onclick = () => {
-      tpStop2();
-      if (!TPS.done[n]) {
-        TPS.done[n] = 1;
-        saveTPS();
-        try {
-          P.pts += 10;
-          saveP();
-        } catch (e) {
-        }
-      }
+    $("#tpdone").onclick = () => tpFinish2(j, n);
+    leave = tpStop2;
+  }, tpFinish2 = function(j, n) {
+    tpStop2();
+    const k = tpKey(j, n);
+    if (!TPS.done[k]) {
+      TPS.done[k] = 1;
+      saveTPS();
       try {
-        confetti2();
-        reward2("tilawati");
+        P.pts += 10;
+        saveP();
       } catch (e) {
       }
-      $("#tpdone").innerHTML = "⭐ " + esc(TPT("done"));
+    }
+    try {
+      confetti2();
+      reward2("tilawati");
+    } catch (e) {
+    }
+    const b = $("#tpdone");
+    if (b) b.innerHTML = "⭐ " + esc(TPT("done"));
+    const D = tpData2(), all = D.every((p, i) => tpDoneJ(i + 1) === p.length);
+    if (all) setTimeout(() => {
+      location.hash = "tilp-cert";
+    }, 2500);
+  }, tpSurah2 = function(j, n, s) {
+    const V = window.QDATA && QDATA[s - 1] || [], pages = tpData2()[5];
+    app.innerHTML = '<div class="row" style="justify-content:space-between;align-items:center"><a class="btn g sm2" href="#tilp-j6">'.concat(ic("back")).concat(esc(TPT("jil")), " 6</a><b>").concat(esc(TPT("pg")), " ").concat(n, " / ").concat(pages.length, '</b></div>\n <section class="rhead tprh"><div class="ar">').concat(esc(SN(s)[0] || ""), "</div><b>").concat(s, ". ").concat(esc(sName(s)), "</b><br><small>").concat(V.length, " ayat · ").concat(esc(TPT("fullS")), "</small></section>\n ").concat(typeof kidHello2 === "function" ? kidHello2(TPT("tap")) : "", '\n <div class="card tpmush">').concat(s !== 1 && s !== 9 ? '<p class="ar tpbsm">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>' : "", '<p class="ar tpflow">').concat(V.map((v, i) => '<span class="tpay" data-a="'.concat(i + 1, '">').concat(esc(v[0]), ' <span class="tpno2">').concat(i + 1, "</span></span>")).join(" "), '</p></div>\n <div class="tpmsg" id="tpmsg"></div><div class="card tplat" id="tplat" hidden></div>\n <div class="row tpctl"><button class="btn a" data-tpgo="play">').concat(ic("play")).concat(esc(TPT("play")), '</button><button class="btn g" data-tpgo="tir">🦜 ').concat(esc(TPT("tir")), '</button><button class="btn g" id="tpst">').concat(ic("stop")).concat(esc(TPT("stop")), '</button></div>\n <button class="btn a" id="tpdone" style="width:100%;margin-top:10px">').concat(TPS.done[tpKey(j, n)] ? "⭐ " : "").concat(esc(TPT("done")), "</button>\n ").concat(n < pages.length ? '<a class="btn g" href="#tilp-j6-'.concat(n + 1, '" style="width:100%;margin-top:8px">').concat(esc(TPT("next")), " ›</a>") : "");
+    const show = (a) => {
+      $$(".tpay.on").forEach((x) => x.classList.remove("on"));
+      const e = $('.tpay[data-a="'.concat(a, '"]'));
+      if (e) {
+        e.classList.add("on");
+        e.scrollIntoView({ block: "center", behavior: "smooth" });
+      }
+      const v = V[a - 1], l = $("#tplat");
+      if (v && l) {
+        l.hidden = false;
+        l.innerHTML = "<b>".concat(a, ".</b> ").concat(esc(S.lang === "id" ? v[2] : v[3] || v[2]));
+      }
     };
+    $$(".tpay").forEach((e) => e.onclick = async () => {
+      if (tpRun) return;
+      const a = +e.dataset.a;
+      show(a);
+      try {
+        await tpSay({ k: "a", s, a });
+      } catch (x) {
+      }
+      e.classList.remove("on");
+    });
+    $("#tpst").onclick = tpStop2;
+    $$("[data-tpgo]").forEach((b) => b.onclick = async () => {
+      if (tpRun) {
+        tpStop2();
+        return;
+      }
+      const mode = b.dataset.tpgo, my = tpRun = Date.now();
+      b.classList.add("on");
+      try {
+        for (let a = 1; a <= V.length && tpRun === my; a++) {
+          show(a);
+          $("#tpmsg").textContent = "👂";
+          const d = await tpSay({ k: "a", s, a });
+          if (mode === "tir" && tpRun === my) {
+            $("#tpmsg").textContent = TPT("your");
+            const e = $('.tpay[data-a="'.concat(a, '"]'));
+            e && e.classList.add("turn");
+            await tpWait(Math.min(25e3, (d || 3e3) * 1.15 + 800));
+            e && e.classList.remove("turn");
+          }
+        }
+      } catch (e) {
+      }
+      if (tpRun === my) {
+        tpStop2();
+        $("#tpdone").classList.add("glow");
+      }
+    });
+    $("#tpdone").onclick = () => tpFinish2(j, n);
     leave = tpStop2;
+  }, tpCert2 = function() {
+    const d = (/* @__PURE__ */ new Date()).toLocaleDateString(S.lang === "id" ? "id-ID" : S.lang === "de" ? "de-DE" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
+    app.innerHTML = '<a class="btn g sm2" href="#tilp">'.concat(ic("back")).concat(esc(TPT("back")), '</a>\n <div class="tpcert"><div class="tpc-in"><div class="ar" style="font-size:30px">بَارَكَ اللّٰهُ فِيْكَ</div><h2>🎓 ').concat(esc(TPT("cert")), "</h2><p>").concat(esc(TPT("certT")), '</p>\n <input id="tpnm" class="tpnm" placeholder="').concat(esc(TPT("name")), '" value="').concat(esc(TPS.name || ""), '"><p class="sm">').concat(esc(d), '</p><div class="tpc-st">⭐⭐⭐⭐⭐</div><small>Ngajik Yuk Guys</small></div></div>');
+    $("#tpnm").oninput = (e) => {
+      TPS.name = e.target.value.slice(0, 40);
+      saveTPS();
+    };
+    try {
+      confetti2(160);
+    } catch (e) {
+    }
+  }, gmHead2 = function(k, extra = "") {
+    return '<div class="row" style="justify-content:space-between;align-items:center"><a class="btn g sm2" href="#game">'.concat(ic("back")).concat(esc(GMT("menu")), "</a><b>").concat(GM_IC[k], " ").concat(esc(GMT("g")[k][0]), "</b></div>").concat(extra);
+  }, gmEnd2 = function(k, score, max) {
+    gmRun = 0;
+    const best = Math.max(GMB[k] || 0, score);
+    GMB[k] = best;
+    saveGMB();
+    try {
+      P.pts += score;
+      saveP();
+    } catch (e) {
+    }
+    const box = $("#gmbox");
+    if (box) box.innerHTML = '<div class="card gmfin"><div class="gmstar">'.concat("⭐".repeat(Math.max(1, Math.round(score / max * 3))), "</div><h2>").concat(esc(GMT("fin")), "</h2><p>").concat(esc(GMT("score")), ": <b>").concat(score, "</b> / ").concat(max, " · ").concat(esc(GMT("best")), ": ").concat(best, '</p><button class="btn a" id="gmag">').concat(esc(GMT("again")), "</button></div>");
+    const b = $("#gmag");
+    if (b) b.onclick = () => vGame2("game-" + k);
+    if (score >= max * 0.6) {
+      try {
+        confetti2(120);
+        reward2("game");
+      } catch (e) {
+      }
+    }
+  }, gmFeed2 = function(ok, el) {
+    try {
+      ok ? SND.chime() : 0;
+    } catch (e) {
+    }
+    if (el) {
+      el.classList.remove("gmok", "gmno");
+      void el.offsetWidth;
+      el.classList.add(ok ? "gmok" : "gmno");
+    }
+    const m = $("#gmmsg");
+    if (m) m.textContent = ok ? GMT("great") : GMT("oops");
+  }, vGame2 = function(h) {
+    gmRun = 0;
+    h = h || "game";
+    const k = h.split("-")[1];
+    if (!k || !GMT("g")[k]) {
+      app.innerHTML = '<section class="rhead gmrh"><div class="ar">لُعْبَة</div><b>'.concat(esc(GMT("t")), "</b><br><small>").concat(esc(GMT("s")), "</small></section>\n  ").concat(typeof kidHello2 === "function" ? kidHello2() : "", '\n  <div class="gmgrid">').concat(Object.entries(GMT("g")).map(([id, g], i) => '<a class="gmcard" href="#game-'.concat(id, '" style="--c:').concat(JCOL[(i * 2 + 1) % 8], '"><span class="gmi">').concat(GM_IC[id], "</span><b>").concat(esc(g[0]), "</b><small>").concat(esc(g[1]), "</small>").concat(GMB[id] ? "<i>⭐ ".concat(GMB[id], "</i>") : "", "</a>")).join(""), "</div>");
+      return;
+    }
+    ({ balon: gmBalon2, memori: gmMemori2, harakat: gmHarakat2, susun: gmSusun2, kereta: gmKereta2 })[k]();
+    leave = () => {
+      gmRun = 0;
+      try {
+        stopAudio2();
+      } catch (e) {
+      }
+    };
+  }, gmBalon2 = function() {
+    const my = gmRun = Date.now();
+    let r = 0, score = 0;
+    const N = 10;
+    app.innerHTML = gmHead2("balon", '<div class="gmbar"><span>'.concat(esc(GMT("round")), ' <b id="gmr">1</b>/').concat(N, "</span><span>").concat(esc(GMT("score")), ' <b id="gms">0</b></span><button class="btn g sm2" id="gml">🔊 ').concat(esc(GMT("listen")), '</button></div><div id="gmbox"><div class="gmsky" id="gmsky"></div><p class="gmmsg" id="gmmsg"></p></div>'));
+    let ans = 0;
+    const next = () => {
+      if (gmRun !== my) return;
+      if (r >= N) return gmEnd2("balon", score, N);
+      r++;
+      $("#gmr").textContent = r;
+      const opts3 = shuf([...Array(28).keys()]).slice(0, 4);
+      ans = opts3[rnd(4)];
+      const sky = $("#gmsky");
+      sky.innerHTML = opts3.map((i, k) => '<button class="gmbl" data-i="'.concat(i, '" style="--x:').concat(8 + k * 23, "%;--d:").concat((k * 0.35).toFixed(2), "s;--c:").concat(JCOL[(i + k) % 8], '"><span class="ar">').concat(LETTERS[i][0], "</span></button>")).join("");
+      setTimeout(() => sayLetter(ans), 300);
+      let lock = false;
+      $$(".gmbl", sky).forEach((b) => b.onclick = () => {
+        if (lock) return;
+        const ok = +b.dataset.i === ans;
+        gmFeed2(ok, b);
+        if (ok) {
+          lock = true;
+          score++;
+          $("#gms").textContent = score;
+          b.classList.add("pop");
+          setTimeout(next, 900);
+        } else {
+          b.classList.add("shake");
+        }
+      });
+    };
+    $("#gml").onclick = () => sayLetter(ans);
+    next();
+  }, gmMemori2 = function() {
+    const my = gmRun = Date.now();
+    const L6 = shuf([...Array(28).keys()]).slice(0, 6);
+    let cards = shuf([...L6.map((i) => ({ i, t: "a" })), ...L6.map((i) => ({ i, t: "n" }))]), open = [], found = 0, moves = 0;
+    app.innerHTML = gmHead2("memori", '<div class="gmbar"><span>'.concat(esc(GMT("moves")), ' <b id="gmv">0</b></span><span>✓ <b id="gmf">0</b>/6</span></div><div id="gmbox"><div class="gmmem">').concat(cards.map((c, k) => '<button class="gmc" data-k="'.concat(k, '"><span class="gmcb">?</span><span class="gmcf">').concat(c.t === "a" ? '<span class="ar">'.concat(LETTERS[c.i][0], "</span>") : "<b>".concat(esc(LETTERS[c.i][1]), "</b>"), "</span></button>")).join(""), '</div><p class="gmmsg" id="gmmsg"></p></div>'));
+    $$(".gmc").forEach((b) => b.onclick = () => {
+      if (gmRun !== my || b.classList.contains("up") || open.length >= 2) return;
+      b.classList.add("up");
+      const c = cards[+b.dataset.k];
+      if (c.t === "a") sayLetter(c.i);
+      open.push(b);
+      if (open.length === 2) {
+        moves++;
+        $("#gmv").textContent = moves;
+        const [a, bb] = open.map((x) => cards[+x.dataset.k]);
+        if (a.i === bb.i && a.t !== bb.t) {
+          open.forEach((x) => x.classList.add("done"));
+          open = [];
+          found++;
+          $("#gmf").textContent = found;
+          gmFeed2(true);
+          if (found === 6) setTimeout(() => gmEnd2("memori", Math.max(1, 12 - Math.max(0, moves - 6)), 12), 900);
+        } else setTimeout(() => {
+          open.forEach((x) => x.classList.remove("up"));
+          open = [];
+        }, 900);
+      }
+    });
+  }, gmHarakat2 = function() {
+    const my = gmRun = Date.now();
+    let r = 0, score = 0;
+    const N = 10, HS = ["a", "i", "u"];
+    app.innerHTML = gmHead2("harakat", '<div class="gmbar"><span>'.concat(esc(GMT("round")), ' <b id="gmr">1</b>/').concat(N, "</span><span>").concat(esc(GMT("score")), ' <b id="gms">0</b></span></div><div id="gmbox"><div class="card gmq"><span class="ar" id="gmar"></span></div><div class="gmopts" id="gmo"></div><p class="gmmsg" id="gmmsg"></p></div>'));
+    const next = () => {
+      if (gmRun !== my) return;
+      if (r >= N) return gmEnd2("harakat", score, N);
+      r++;
+      $("#gmr").textContent = r;
+      const li = 1 + rnd(27), h = HS[rnd(3)];
+      $("#gmar").textContent = tpAr(li, h);
+      $("#gmmsg").textContent = "";
+      const right = tpLa(li, h), opts3 = shuf(HS.map((x) => tpLa(li, x)));
+      let lock = false;
+      $("#gmo").innerHTML = opts3.map((o) => '<button class="btn gmop" data-o="'.concat(esc(o), '">').concat(esc(o), "</button>")).join("");
+      $$(".gmop").forEach((b) => b.onclick = () => {
+        if (lock) return;
+        const ok = b.dataset.o === right;
+        gmFeed2(ok, b);
+        if (ok) {
+          lock = true;
+          score++;
+          $("#gms").textContent = score;
+          tpTTS2(tpAr(li, h));
+          setTimeout(next, 1100);
+        }
+      });
+    };
+    next();
+  }, gmSusun2 = function() {
+    const my = gmRun = Date.now();
+    let r = 0, score = 0;
+    const N = 5;
+    const pool = [];
+    if (window.QDATA) for (let s = 114; s >= 93; s--) (QDATA[s - 1] || []).forEach((v, i) => {
+      const w = v[0].split(" ").filter((x) => /[\u0621-\u064A]/.test(x));
+      if (w.length >= 3 && w.length <= 6) pool.push({ s, a: i + 1, w });
+    });
+    const qs = shuf(pool).slice(0, N);
+    app.innerHTML = gmHead2("susun", '<div class="gmbar"><span>'.concat(esc(GMT("round")), ' <b id="gmr">1</b>/').concat(N, "</span><span>").concat(esc(GMT("score")), ' <b id="gms">0</b></span><button class="btn g sm2" id="gml">🔊 ').concat(esc(GMT("listen")), '</button></div><div id="gmbox"><p class="sm mut" id="gmsr" style="text-align:center"></p><div class="card gmans ar" id="gmans"></div><div class="gmpcs" id="gmp"></div><p class="gmmsg" id="gmmsg"></p></div>'));
+    let q;
+    const next = () => {
+      if (gmRun !== my) return;
+      if (r >= N || !qs[r]) return gmEnd2("susun", score, N);
+      q = qs[r++];
+      $("#gmr").textContent = r;
+      $("#gmsr").textContent = "".concat(sName(q.s), " : ").concat(q.a);
+      $("#gmans").innerHTML = "";
+      $("#gmmsg").textContent = "";
+      let pos = 0, miss = 0;
+      const pcs = shuf(q.w.map((t, i) => ({ t, i })));
+      $("#gmp").innerHTML = pcs.map((p) => '<button class="gmpc ar" data-i="'.concat(p.i, '">').concat(esc(p.t), "</button>")).join("");
+      playAyah(q.s, q.a).catch(() => {
+      });
+      $$(".gmpc").forEach((b) => b.onclick = () => {
+        const i = +b.dataset.i;
+        if (i === pos) {
+          pos++;
+          b.disabled = true;
+          b.classList.add("used");
+          $("#gmans").insertAdjacentHTML("beforeend", '<span class="gmw">'.concat(esc(q.w[i]), "</span> "));
+          try {
+            SND.chime();
+          } catch (e) {
+          }
+          if (pos === q.w.length) {
+            if (!miss) score++;
+            $("#gms").textContent = score;
+            gmFeed2(true);
+            setTimeout(next, 1500);
+          }
+        } else {
+          miss++;
+          gmFeed2(false, b);
+        }
+      });
+    };
+    $("#gml").onclick = () => q && playAyah(q.s, q.a).catch(() => {
+    });
+    next();
+  }, gmKereta2 = function() {
+    const my = gmRun = Date.now();
+    const start = rnd(22), seq = [0, 1, 2, 3, 4, 5].map((x) => start + x);
+    let pos = 0, miss = 0;
+    app.innerHTML = gmHead2("kereta", '<div id="gmbox"><div class="gmtrain" id="gmt">'.concat(seq.map((x, k) => '<span class="gmwag" data-k="'.concat(k, '">').concat(k === 0 ? "🚂" : "", '<b class="ar">?</b></span>')).join(""), '</div><div class="gmpcs" id="gmp">').concat(shuf(seq).map((i) => '<button class="gmpc ar" data-i="'.concat(i, '">').concat(LETTERS[i][0], "</button>")).join(""), '</div><p class="gmmsg" id="gmmsg"></p></div>'));
+    $$(".gmpc").forEach((b) => b.onclick = () => {
+      if (gmRun !== my) return;
+      const i = +b.dataset.i;
+      if (i === seq[pos]) {
+        const w = $('.gmwag[data-k="'.concat(pos, '"] b'));
+        w.textContent = LETTERS[i][0];
+        w.parentElement.classList.add("ok");
+        b.disabled = true;
+        b.classList.add("used");
+        sayLetter(i);
+        pos++;
+        if (pos === seq.length) {
+          $("#gmt").classList.add("go");
+          gmFeed2(true);
+          setTimeout(() => gmEnd2("kereta", Math.max(1, 6 - miss), 6), 1600);
+        }
+      } else {
+        miss++;
+        gmFeed2(false, b);
+      }
+    });
+  }, vIlmu2 = function(h) {
+    const m = (h || "").match(/^ilmu-(\w+)(-quiz)?/);
+    const sec = m && ILMU.find((x) => x.id === m[1]);
+    if (!sec) {
+      app.innerHTML = "".concat(lnTabs("ilmu"), '<section class="rhead ilrh"><div class="ar">الْعِلْمُ نُوْرٌ</div><b>').concat(esc(ILT("t")), "</b><br><small>").concat(esc(ILT("s")), "</small></section>\n  ").concat(typeof kidHello2 === "function" ? kidHello2() : "", '\n  <div class="ilgrid">').concat(ILMU.map((x, i) => '<a class="ilcard" href="#ilmu-'.concat(x.id, '" style="--c:').concat(JCOL[i % 8], '"><span class="ile">').concat(x.e, "</span><b>").concat(esc(T3(x.t)), "</b><small>").concat(x.it.length, " ").concat(S.lang === "id" ? "materi" : S.lang === "de" ? "Themen" : "topics", "</small></a>")).join(""), '</div>\n  <a class="card prow" href="#lagu"><span class="pic">🎵</span><b style="flex:1">').concat(esc(LGT("t")), '</b>›</a><a class="card prow" href="#game"><span class="pic">🎮</span><b style="flex:1">').concat(esc(GMT("t")), "</b>›</a>");
+      return;
+    }
+    if (m[2] && sec.q) {
+      const qs = sec.q.map((q) => {
+        const o = shuf([q[1], ...q[2]]);
+        return { q: "<b>".concat(esc(q[0]), "</b>"), o: o.map(esc), a: o.indexOf(q[1]) };
+      });
+      return quiz2(T3(sec.t), qs);
+    }
+    app.innerHTML = '<div class="row" style="justify-content:space-between;align-items:center"><a class="btn g sm2" href="#ilmu">'.concat(ic("back")).concat(esc(ILT("back")), "</a>").concat(sec.q ? '<a class="btn a sm2" href="#ilmu-'.concat(sec.id, '-quiz">🎯 ').concat(esc(ILT("quiz")), "</a>") : "", '</div>\n <section class="rhead ilrh"><div class="ile2">').concat(sec.e, "</div><b>").concat(esc(T3(sec.t)), "</b><br><small>").concat(esc(sec.intro), "</small></section>\n ").concat(typeof kidHello2 === "function" ? kidHello2() : "", "\n ").concat(sec.it.map((x, i) => '<div class="card ilit'.concat(sec.id === "sirah" ? " ilsir" : "", '" style="--c:').concat(JCOL[i % 8], '"><b>').concat(esc(x[0]), "</b>").concat(x[1] ? '<p class="ar dar" style="margin:6px 0">'.concat(esc(x[1]), "</p>") : "", '<p style="margin:4px 0 0">').concat(esc(x[2]), "</p>").concat(x[1] && x[1].split(" ").length > 2 ? '<button class="btn g sm2" data-ilp="'.concat(i, '" style="margin-top:8px">').concat(ic("play")).concat(esc(L("listen")), "</button>") : "", "</div>")).join(""), "\n ").concat(sec.dal ? '<p class="sm mut">'.concat(esc(ILT("dalil")), ": ").concat(esc(sec.dal), "</p>") : "", '<p class="sm mut">').concat(esc(ILT("note")), "</p>\n ").concat(sec.q ? '<a class="btn a" href="#ilmu-'.concat(sec.id, '-quiz" style="width:100%">🎯 ').concat(esc(ILT("quiz")), "</a>") : "");
+    $$("[data-ilp]").forEach((b) => b.onclick = () => {
+      ttsStop2();
+      ttsSpeak2(sec.it[+b.dataset.ilp][1]).catch(() => {
+      });
+    });
+    leave = () => ttsStop2();
+  }, lgCompose2 = function(sg) {
+    let seed = sg.seed * 7919;
+    const r = (m) => {
+      seed = seed * 1103515245 + 12345 & 2147483647;
+      return seed % m;
+    };
+    const SC = [0, 2, 4, 5, 7, 9, 11, 12, 14, 16], ev = [];
+    let t = 0;
+    const q = 60 / sg.bpm / 2;
+    sg.l.forEach((line, li) => {
+      const words = line.split(" "), n = words.reduce((a, w) => a + lgSyl(w), 0), last = li === sg.l.length - 1;
+      const typ = last ? 3 : li % 4;
+      let deg = typ === 1 ? 4 : typ === 2 ? 2 : 0;
+      const notes = [];
+      for (let i = 0; i < n; i++) {
+        const p = i / Math.max(1, n - 1);
+        let tgt = typ === 0 ? Math.round(Math.sin(p * Math.PI) * 5) : typ === 1 ? Math.round(4 + p * 2 - (p > 0.7 ? 3 : 0)) : typ === 2 ? Math.round(5 - p * 3) : Math.round(Math.sin(p * Math.PI) * 4 * (1 - p));
+        deg = Math.max(0, Math.min(9, tgt + (r(3) === 0 ? r(2) ? 1 : -1 : 0)));
+        if (i === n - 1) deg = typ === 3 ? 0 : typ === 1 ? 4 : typ === 2 ? 2 : 4;
+        notes.push(deg);
+      }
+      let wi = 0, si = 0;
+      words.forEach((w, k) => {
+        const sy = lgSyl(w);
+        for (let s = 0; s < sy; s++) {
+          const isLast = si === n - 1, d = isLast ? q * 3 : q;
+          ev.push({ t, d, f: 262 * Math.pow(2, (SC[notes[si]] + sg.key) / 12), li, wk: k, first: s === 0 });
+          t += d;
+          si++;
+        }
+      });
+      t += q;
+    });
+    return { ev, len: t };
+  }, lgStop2 = function() {
+    if (!LGP) return;
+    const p = LGP;
+    LGP = null;
+    clearInterval(p.iv);
+    try {
+      p.ctx.close();
+    } catch (e) {
+    }
+    $$(".lgw.on,.lgline.on").forEach((x) => x.classList.remove("on"));
+    const b = $("#lgpp");
+    if (b) b.innerHTML = ic("play") + esc(LGT("play"));
+  }, lgPlay2 = function(sg, slow, loop) {
+    lgStop2();
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    const ctx = new AC(), M = ctx.createGain();
+    M.gain.value = 0.5;
+    M.connect(ctx.destination);
+    const sp = slow ? 1.3 : 1, { ev, len } = lgCompose2(sg), t0 = ctx.currentTime + 0.3;
+    const note = (f, at, d, type, v) => {
+      const o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = type;
+      o.frequency.value = f;
+      g.gain.setValueAtTime(0, at);
+      g.gain.linearRampToValueAtTime(v, at + 0.02);
+      g.gain.exponentialRampToValueAtTime(1e-3, at + Math.max(0.2, d * 1.4));
+      o.connect(g);
+      g.connect(M);
+      o.start(at);
+      o.stop(at + d * 1.5 + 0.1);
+    };
+    ev.forEach((e) => {
+      const at = t0 + e.t * sp;
+      note(e.f, at, e.d * sp, "triangle", 0.32);
+      note(e.f * 2, at, e.d * sp * 0.6, "sine", 0.06);
+    });
+    const beat = 60 / sg.bpm * sp;
+    for (let b2 = 0, k = 0; b2 * beat < len * sp; b2++, k++) {
+      const at = t0 + b2 * beat;
+      if (k % 2 === 0) note(65.4 * Math.pow(2, sg.key / 12) * (k % 4 === 0 ? 1 : 1.5), at, beat * 1.6, "sine", 0.22);
+      const n = ctx.createBufferSource(), buf = ctx.createBuffer(1, ctx.sampleRate * 0.05, ctx.sampleRate), d = buf.getChannelData(0);
+      for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length);
+      n.buffer = buf;
+      const g = ctx.createGain();
+      g.gain.value = k % 2 ? 0.05 : 0.08;
+      n.connect(g);
+      g.connect(M);
+      n.start(at);
+    }
+    const p = LGP = { ctx, iv: 0, sg };
+    const b = $("#lgpp");
+    if (b) b.innerHTML = ic("pause") + esc(LGT("pause"));
+    p.iv = setInterval(() => {
+      if (LGP !== p) return;
+      const t = (ctx.currentTime - t0) / sp;
+      if (t > len + 0.3) {
+        if (loop()) {
+          lgPlay2(sg, slow, loop);
+        } else lgStop2(), setTimeout(() => {
+          try {
+            reward2("lagu");
+          } catch (e) {
+          }
+        }, 300);
+        return;
+      }
+      let cur = null;
+      for (const e of ev) {
+        if (e.t <= t) cur = e;
+        else break;
+      }
+      if (!cur) return;
+      $$(".lgline").forEach((x, i) => x.classList.toggle("on", i === cur.li));
+      $$(".lgw.on").forEach((x) => x.classList.remove("on"));
+      const w = $('.lgw[data-w="'.concat(cur.li, "-").concat(cur.wk, '"]'));
+      if (w) {
+        w.classList.add("on");
+        if (cur.first && cur.wk === 0) {
+          const ln = w.closest(".lgline");
+          ln && ln.scrollIntoView({ block: "center", behavior: "smooth" });
+        }
+      }
+    }, 60);
+  }, vLagu2 = function(h) {
+    lgStop2();
+    const m = (h || "").match(/^lagu-(\w+)/), sg = m && LAGU.find((x) => x.id === m[1]);
+    if (!sg) {
+      app.innerHTML = "".concat(lnTabs("lagu"), '<section class="rhead lgrh"><div class="ar">أُنْشُوْدَة</div><b>').concat(esc(LGT("t")), "</b><br><small>").concat(esc(LGT("s")), "</small></section>\n  ").concat(typeof kidHello2 === "function" ? kidHello2(LGT("sing")) : "", '\n  <div class="lglist">').concat(LAGU.map((x, i) => '<a class="card lgc" href="#lagu-'.concat(x.id, '" style="--c:').concat(JCOL[i % 8], '"><span class="lge">').concat(x.e, '</span><span style="flex:1"><b>').concat(esc(x.t), '</b><br><small class="mut">').concat(esc(x.l[0]), '…</small></span><span class="lgpl">▶</span></a>')).join(""), '</div>\n  <a class="card prow" href="#asma"><span class="pic">🎶</span><b style="flex:1">').concat(esc(AUT("songs")), '</b>›</a><p class="sm mut">').concat(esc(LGT("note")), "</p>");
+      return;
+    }
+    let loop = false, slow = false;
+    app.innerHTML = '<div class="row" style="justify-content:space-between;align-items:center"><a class="btn g sm2" href="#lagu">'.concat(ic("back")).concat(esc(LGT("t")), '</a></div>\n <div class="lgstage" style="--c:').concat(JCOL[LAGU.indexOf(sg) % 8], '"><div class="lgtitle"><span class="lge2">').concat(sg.e, "</span><b>").concat(esc(sg.t), "</b></div>\n ").concat(typeof kidHello2 === "function" ? kidHello2(LGT("sing")) : "", '\n <div class="lglyr">').concat(sg.l.map((ln, li) => '<p class="lgline">'.concat(ln.split(" ").map((w, k) => '<span class="lgw" data-w="'.concat(li, "-").concat(k, '">').concat(esc(w), "</span>")).join(" "), "</p>")).join(""), '</div></div>\n <div class="row tpctl"><button class="btn a" id="lgpp">').concat(ic("play")).concat(esc(LGT("play")), '</button><button class="btn g" id="lglp">🔁 ').concat(esc(LGT("loop")), '</button><button class="btn g" id="lgsl">🐢 ').concat(esc(LGT("slow")), "</button></div>");
+    $("#lgpp").onclick = () => LGP ? lgStop2() : lgPlay2(sg, slow, () => loop);
+    $("#lglp").onclick = (e) => {
+      loop = !loop;
+      e.currentTarget.classList.toggle("a", loop);
+    };
+    $("#lgsl").onclick = (e) => {
+      slow = !slow;
+      e.currentTarget.classList.toggle("a", slow);
+      if (LGP) lgPlay2(sg, slow, () => loop);
+    };
+    leave = lgStop2;
   }, psCard2 = function(d, i, kind) {
     return '<div class="card doa"><b>'.concat(esc(T3(d.n)), '</b><p class="ar dar">').concat(esc(d.ar), '</p><p class="dlat">').concat(esc(d.l), '</p><p style="margin:4px 0">').concat(esc(T3(d.m)), '</p><p class="sm mut" style="margin:4px 0 8px">').concat(esc(d.r), '</p><button class="btn g sm2" data-psp="').concat(kind, ":").concat(i, '">').concat(ic("play")).concat(esc(PST("listen")), "</button></div>");
   }, vPuasa2 = function(h) {
@@ -9354,6 +10466,16 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
         const d = new Date(Date.now() - (29 - i) * 864e5), kk = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(), x = PSD[kk] || {};
         return '<span class="psd'.concat(x.puasa ? " ok" : x.half ? " half" : "").concat(kk === k ? " now" : "", '" title="').concat(kk, '">').concat(x.puasa ? "⭐" : x.half ? "🌗" : d.getDate(), "</span>");
       }).join(""), "</div></div>");
+    } else if (psTab === "imsak") {
+      if (!IB.loc || !IB.loc.lat) body = '<div class="card"><p class="sm" style="margin:0">'.concat(esc(PST("noLoc")), '</p><a class="btn a sm2" href="#sholat" style="margin-top:8px">').concat(ic("pin")).concat(esc(L("sholat")), "</a></div>");
+      else {
+        const st = isRam ? -(hp.d - 1) : 0, hd = ["Tgl", "Imsak", "Subuh", "Terbit", "Dzuhur", "Ashar", "Maghrib", "Isya"], K = ["imsak", "fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"];
+        const rows = Array.from({ length: 30 }, (_, i) => {
+          const t = dayTimes2(st + i), dt = new Date(Date.now() + (st + i) * 864e5), hh = typeof hParts2 === "function" ? hParts2(dt) : null, now = st + i === 0;
+          return '<tr class="'.concat(now ? "now" : "", '"><td><b>').concat(isRam ? i + 1 : dt.getDate() + "/" + (dt.getMonth() + 1), "</b>").concat(isRam ? "<small>".concat(dt.getDate(), "/").concat(dt.getMonth() + 1, "</small>") : hh ? "<small>".concat(hh.d, " ").concat(esc(hMonth(hh.m)), "</small>") : "", "</td>").concat(K.map((k) => '<td class="'.concat(k === "imsak" || k === "maghrib" ? "hl" : "", '">').concat(PT.hm(t.r[k]), "</td>")).join(""), "</tr>");
+        }).join("");
+        body = '<div class="card"><b>🗓️ '.concat(esc(PST("imT")), '</b><p class="sm mut" style="margin:4px 0 0">').concat(esc(IB.loc.n || ""), " · ").concat(esc(PST("imS")), '</p></div>\n  <div class="card imtw"><table class="imt"><thead><tr>').concat(hd.map((x) => "<th>".concat(x, "</th>")).join(""), "</tr></thead><tbody>").concat(rows, "</tbody></table></div>\n  ").concat(window.Native ? "" : '<button class="btn g" id="imprint" style="width:100%">'.concat(ic("dl")).concat(esc(PST("imP")), "</button>"));
+      }
     } else if (psTab === "niat") body = PS_NIAT.map((d, i) => psCard2(d, i, "n")).join("");
     else if (psTab === "doa") body = PS_DOA.map((d, i) => psCard2(d, i, "d")).join("");
     else if (psTab === "jenis") body = PS_JENIS.map((j) => '<div class="card"><b>'.concat(esc(j[0]), '</b><p style="margin:4px 0">').concat(esc(T3(j[1])), '</p><p class="sm mut" style="margin:0">').concat(esc(j[2]), "</p></div>")).join("");
@@ -9395,6 +10517,13 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
       if (a === "puasa" || a === "half") setTimeout(() => vPuasa2(), 900);
     });
     count();
+    const pr = $("#imprint");
+    if (pr) pr.onclick = () => {
+      try {
+        window.print();
+      } catch (e) {
+      }
+    };
     clearInterval(psTick);
     const clock = () => {
       const el = $("#psclock");
@@ -9555,7 +10684,7 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
       $("#amc").textContent = T.amined;
     };
   };
-  var markDay = markDay2, streak = streak2, toast = toast2, playSrcs = playSrcs2, stopAudio = stopAudio2, dropBasmalah = dropBasmalah2, confetti = confetti2, tick = tick2, applyTheme = applyTheme2, route = route2, sheet = sheet2, vHome = vHome2, forms = forms2, vHija = vHija2, openLetter = openLetter2, vTaj = vTaj2, vQuran = vQuran2, ayahHTML = ayahHTML2, drawPlayer = drawPlayer2, arTokens = arTokens2, vMur = vMur2, quiz = quiz2, opts = opts2, mSambung = mSambung2, mTebak = mTebak2, mHuruf = mHuruf2, mTaj = mTaj2, openSettings = openSettings2, themePicker = themePicker2, modePicker = modePicker2, setMode = setMode2, wirePickers = wirePickers2, openModes = openModes2, onboarding = onboarding2, bgStart = bgStart2, bgStop = bgStop2, silence = silence2, hfPct = hfPct2, dayTimes = dayTimes2, nextPrayer = nextPrayer2, hijri = hijri2, gdate = gdate2, methodFor = methodFor2, setLoc = setLoc2, pickLoc = pickLoc2, getGPS = getGPS2, schedAdzan = schedAdzan2, playAdzan = playAdzan2, vSholat = vSholat2, sunSVG = sunSVG2, vKiblat = vKiblat2, zDayRoll = zDayRoll2, vZikir = vZikir2, hadCard = hadCard2, vHadits = vHadits2, wireHad = wireHad2, homeIbadah = homeIbadah2, ttsSpeak = ttsSpeak2, ttsStop = ttsStop2, vDoa = vDoa2, addAmin = addAmin2, vKeluarga = vKeluarga2, thLoad = thLoad2, thSave = thSave2, vAsma = vAsma2, hParts = hParts2, vKalender = vKalender2, vZakat = vZakat2, openExt = openExt2, mLoc = mLoc2, mxCached = mxCached2, vMasjid = vMasjid2, vTatacara = vTatacara2, shSeq = shSeq2, vBimbing = vBimbing2, ambPanel = ambPanel2, shRecCard = shRecCard2, wireShRec = wireShRec2, lyrLine = lyrLine2, asmaSongCard = asmaSongCard2, wireAsmaSong = wireAsmaSong2, closeKar = closeKar2, openKar = openKar2, karFX = karFX2, vTilawati = vTilawati2, tirStop = tirStop2, kidMascot = kidMascot2, kidHello = kidHello2, reward = reward2, rwNext = rwNext2, lvlCard = lvlCard2, misCheck = misCheck2, misCard = misCard2, giftCard = giftCard2, engageBlock = engageBlock2, wireEngage = wireEngage2, vHadiah = vHadiah2, kidBuddy = kidBuddy2, tpPage = tpPage2, tpSay = tpSay2, tpStop = tpStop2, vTilP = vTilP2, psCard = psCard2, vPuasa = vPuasa2, canTTS = canTTS2, vJuzAmma = vJuzAmma2, jaMap = jaMap2, iqPages = iqPages2, iqPct = iqPct2, vIqro = vIqro2, iqPage = iqPage2, vLisensi = vLisensi2;
+  var markDay = markDay2, streak = streak2, toast = toast2, playSrcs = playSrcs2, stopAudio = stopAudio2, dropBasmalah = dropBasmalah2, confetti = confetti2, tick = tick2, applyTheme = applyTheme2, route = route2, sheet = sheet2, vHome = vHome2, forms = forms2, vHija = vHija2, openLetter = openLetter2, vTaj = vTaj2, vQuran = vQuran2, ayahHTML = ayahHTML2, drawPlayer = drawPlayer2, arTokens = arTokens2, vMur = vMur2, quiz = quiz2, opts = opts2, mSambung = mSambung2, mTebak = mTebak2, mHuruf = mHuruf2, mTaj = mTaj2, openSettings = openSettings2, themePicker = themePicker2, modePicker = modePicker2, setMode = setMode2, wirePickers = wirePickers2, openModes = openModes2, onboarding = onboarding2, bgStart = bgStart2, bgStop = bgStop2, silence = silence2, hfPct = hfPct2, dayTimes = dayTimes2, nextPrayer = nextPrayer2, hijri = hijri2, gdate = gdate2, methodFor = methodFor2, setLoc = setLoc2, pickLoc = pickLoc2, getGPS = getGPS2, schedAdzan = schedAdzan2, playAdzan = playAdzan2, vSholat = vSholat2, sunSVG = sunSVG2, vKiblat = vKiblat2, zDayRoll = zDayRoll2, vZikir = vZikir2, hadCard = hadCard2, vHadits = vHadits2, wireHad = wireHad2, homeIbadah = homeIbadah2, ttsSpeak = ttsSpeak2, ttsStop = ttsStop2, vDoa = vDoa2, addAmin = addAmin2, vKeluarga = vKeluarga2, thLoad = thLoad2, thSave = thSave2, vAsma = vAsma2, hParts = hParts2, vKalender = vKalender2, vZakat = vZakat2, openExt = openExt2, mLoc = mLoc2, mxCached = mxCached2, vMasjid = vMasjid2, vTatacara = vTatacara2, shSeq = shSeq2, vBimbing = vBimbing2, ambPanel = ambPanel2, shRecCard = shRecCard2, wireShRec = wireShRec2, lyrLine = lyrLine2, asmaSongCard = asmaSongCard2, wireAsmaSong = wireAsmaSong2, closeKar = closeKar2, openKar = openKar2, karFX = karFX2, vTilawati = vTilawati2, tirStop = tirStop2, kidMascot = kidMascot2, kidHello = kidHello2, reward = reward2, rwNext = rwNext2, lvlCard = lvlCard2, misCheck = misCheck2, misCard = misCard2, giftCard = giftCard2, engageBlock = engageBlock2, wireEngage = wireEngage2, vHadiah = vHadiah2, kidBuddy = kidBuddy2, tpRand = tpRand2, tpJ1 = tpJ12, tpWords = tpWords2, tpData = tpData2, tpTTS = tpTTS2, tpStop = tpStop2, tpTok = tpTok2, vTilP = vTilP2, tpFinish = tpFinish2, tpSurah = tpSurah2, tpCert = tpCert2, gmHead = gmHead2, gmEnd = gmEnd2, gmFeed = gmFeed2, vGame = vGame2, gmBalon = gmBalon2, gmMemori = gmMemori2, gmHarakat = gmHarakat2, gmSusun = gmSusun2, gmKereta = gmKereta2, vIlmu = vIlmu2, lgCompose = lgCompose2, lgStop = lgStop2, lgPlay = lgPlay2, vLagu = vLagu2, psCard = psCard2, vPuasa = vPuasa2, canTTS = canTTS2, vJuzAmma = vJuzAmma2, jaMap = jaMap2, iqPages = iqPages2, iqPct = iqPct2, vIqro = vIqro2, iqPage = iqPage2, vLisensi = vLisensi2;
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = (s) => String(s != null ? s : "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   const p3 = (n) => String(n).padStart(3, "0");
@@ -9724,8 +10853,8 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
     return g[rnd(g.length)];
   };
   const NAV = [["home", "home", "home"], ["learn", "star", "hija"], ["quran", "book", "quran"], ["scroll", "phone", "scroll"], ["ibadah", "moon", "sholat"], ["mur", "brain", "mur"]];
-  const NAVOF = { hija: "learn", tajwid: "learn", baca: "quran", sholat: "ibadah", kiblat: "ibadah", zikir: "ibadah", hadits: "ibadah", doa: "ibadah", hafal: "mur", yasin: "ibadah", tahlil: "ibadah", tatacara: "ibadah", rekam: "ibadah", hadiah: "home", tilp: "learn", puasa: "ibadah", tilawati: "learn", asma: "ibadah", kalender: "ibadah", zakat: "ibadah", masjid: "ibadah", unduh: "ibadah", juzamma: "learn", iqro: "learn" };
-  const lnTabs = (cur) => '<div class="tabs">'.concat([["hija", L("hija")], ["iqro", "Iqro' 1–6"], ["juzamma", L("jaT")], ["tilawati", "Tilawati"], ["tajwid", L("tajwid")]].map(([k, n]) => '<a class="tab'.concat(k === cur ? " on" : "", '" href="#').concat(k, '" style="text-decoration:none;display:inline-flex;align-items:center">').concat(esc(n), "</a>")).join(""), "</div>");
+  const NAVOF = { hija: "learn", tajwid: "learn", baca: "quran", sholat: "ibadah", kiblat: "ibadah", zikir: "ibadah", hadits: "ibadah", doa: "ibadah", hafal: "mur", yasin: "ibadah", tahlil: "ibadah", tatacara: "ibadah", rekam: "ibadah", hadiah: "home", game: "learn", ilmu: "learn", lagu: "learn", tilp: "learn", puasa: "ibadah", tilawati: "learn", asma: "ibadah", kalender: "ibadah", zakat: "ibadah", masjid: "ibadah", unduh: "ibadah", juzamma: "learn", iqro: "learn" };
+  const lnTabs = (cur) => '<div class="tabs">'.concat([["hija", L("hija")], ["iqro", "Iqro' 1–6"], ["juzamma", L("jaT")], ["tilawati", "Tilawati"], ["game", GMT("t")], ["lagu", LGT("t")], ["ilmu", ILT("t")], ["tajwid", L("tajwid")]].map(([k, n]) => '<a class="tab'.concat(k === cur ? " on" : "", '" href="#').concat(k, '" style="text-decoration:none;display:inline-flex;align-items:center">').concat(esc(n), "</a>")).join(""), "</div>");
   $("#modeBtn").onclick = () => openModes2();
   $("#setBtn").onclick = () => openSettings2();
   const app = $("#app");
@@ -12489,17 +13618,354 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
   };
   window.addEventListener("hashchange", () => setTimeout(kidBuddy2, 50));
   setTimeout(kidBuddy2, 600);
-  const TP_L = [["أَ", "a", "Alif"], ["بَ", "ba", "Ba"], ["تَ", "ta", "Ta"], ["ثَ", "tsa", "Tsa"], ["جَ", "ja", "Jim"], ["حَ", "ha", "Ha"], ["خَ", "kho", "Kho"], ["دَ", "da", "Dal"], ["ذَ", "dza", "Dzal"], ["رَ", "ro", "Ro"], ["زَ", "za", "Zai"], ["سَ", "sa", "Sin"], ["شَ", "sya", "Syin"], ["صَ", "sho", "Shod"], ["ضَ", "dho", "Dhod"], ["طَ", "tho", "Tho"], ["ظَ", "zho", "Zho"], ["عَ", "'a", "'Ain"], ["غَ", "gho", "Ghoin"], ["فَ", "fa", "Fa"], ["قَ", "qo", "Qof"], ["كَ", "ka", "Kaf"], ["لَ", "la", "Lam"], ["مَ", "ma", "Mim"], ["نَ", "na", "Nun"], ["وَ", "wa", "Wau"], ["هَ", "ha", "Ha'"], ["يَ", "ya", "Ya"]];
+  const TP_L = [["أ", "a", "Alif", ""], ["ب", "ba", "Ba", "b"], ["ت", "ta", "Ta", "t"], ["ث", "tsa", "Tsa", "ts"], ["ج", "ja", "Jim", "j"], ["ح", "ha", "Ha", "h"], ["خ", "kho", "Kho", "kh"], ["د", "da", "Dal", "d"], ["ذ", "dza", "Dzal", "dz"], ["ر", "ro", "Ro", "r"], ["ز", "za", "Zai", "z"], ["س", "sa", "Sin", "s"], ["ش", "sya", "Syin", "sy"], ["ص", "sho", "Shod", "sh"], ["ض", "dho", "Dhod", "dh"], ["ط", "tho", "Tho", "th"], ["ظ", "zho", "Zho", "zh"], ["ع", "'a", "'Ain", "'"], ["غ", "gho", "Ghoin", "gh"], ["ف", "fa", "Fa", "f"], ["ق", "qo", "Qof", "q"], ["ك", "ka", "Kaf", "k"], ["ل", "la", "Lam", "l"], ["م", "ma", "Mim", "m"], ["ن", "na", "Nun", "n"], ["و", "wa", "Wau", "w"], ["ه", "ha", "Ha'", "h"], ["ي", "ya", "Ya", "y"]];
+  const TP_H = { a: "َ", i: "ِ", u: "ُ", an: "ً", in: "ٍ", un: "ٌ" };
+  const TP_HEAVY = /* @__PURE__ */ new Set([6, 9, 13, 14, 15, 16, 18, 20]);
+  const tpAr = (li, h) => {
+    let b = TP_L[li][0];
+    if (li === 0) b = h === "i" || h === "in" ? "إ" : "أ";
+    return b + TP_H[h];
+  };
+  const tpLa = (li, h) => {
+    const r = TP_L[li][3];
+    if (h === "a") return TP_L[li][1];
+    const v = h === "an" && TP_HEAVY.has(li) ? "on" : h;
+    return (li === 0 ? "" : r) + v;
+  };
   const TP_TX = {
-    id: { t: "Latihan ala Tilawati", s: "Belajar membaca huruf berharakat fathah, baris demi baris, dengan ketukan berirama. Dengar, ikuti, lalu tirukan!", pg: "Halaman", newL: "Kenalan huruf baru", play: "Dengar & ikuti", tir: "Tirukan", stop: "Berhenti", slow: "Pelan", mid: "Sedang", fast: "Cepat", done: "Selesai halaman ini", your: "Giliranmu! 🎤", tap: "Ketuk huruf untuk mendengar", back: "Semua halaman", note: "Latihan buatan aplikasi dengan gaya metode Tilawati (bukan buku resmi Tilawati). Suara memakai suara Arab di HP.", next: "Halaman berikutnya" },
-    en: { t: "Tilawati-style practice", s: "Learn to read letters with fathah, line by line, with a rhythmic beat. Listen, follow, then repeat!", pg: "Page", newL: "Meet a new letter", play: "Listen & follow", tir: "Repeat", stop: "Stop", slow: "Slow", mid: "Medium", fast: "Fast", done: "Finish this page", your: "Your turn! 🎤", tap: "Tap a letter to hear it", back: "All pages", note: "App-made practice in the style of the Tilawati method (not the official Tilawati book). Uses the phone's Arabic voice.", next: "Next page" },
-    de: { t: "Übung im Tilawati-Stil", s: "Buchstaben mit Fatha Zeile für Zeile im Rhythmus lesen. Hören, mitlesen, nachsprechen!", pg: "Seite", newL: "Neuer Buchstabe", play: "Hören & mitlesen", tir: "Nachsprechen", stop: "Stopp", slow: "Langsam", mid: "Mittel", fast: "Schnell", done: "Seite abschließen", your: "Du bist dran! 🎤", tap: "Buchstaben antippen zum Hören", back: "Alle Seiten", note: "Übung der App im Stil der Tilawati-Methode (nicht das offizielle Tilawati-Buch). Nutzt die arabische Stimme des Handys.", next: "Nächste Seite" }
+    id: {
+      t: "Latihan ala Tilawati",
+      s: "Enam jilid bertahap: dari huruf berharakat sampai membaca ayat bersambung dengan lancar. Dengar, ikuti, lalu tirukan!",
+      jil: "Jilid",
+      pg: "Halaman",
+      newL: "Kenalan huruf baru",
+      play: "Dengar & ikuti",
+      tir: "Tirukan",
+      stop: "Berhenti",
+      slow: "Pelan",
+      mid: "Sedang",
+      fast: "Cepat",
+      done: "Selesai halaman ini",
+      your: "Giliranmu! 🎤",
+      tap: "Ketuk untuk mendengar",
+      back: "Kembali",
+      next: "Halaman berikutnya",
+      nextJ: "Lanjut ke jilid berikutnya",
+      note: "Latihan buatan aplikasi dengan gaya metode Tilawati (bukan buku resmi Tilawati). Jilid 1–2 memakai suara Arab di HP; Jilid 3–6 memakai rekaman asli qari.",
+      J: [["Huruf berharakat fathah", "أَ بَ تَ", "Mengenal huruf hijaiyah satu per satu dengan bunyi a."], ["Kasrah, dhammah & tanwin", "بِ بُ بً", "Bunyi i, u, dan an–in–un."], ["Huruf sambung & mad", "قَالَ فِيْ", "Huruf bersambung dan bacaan panjang (mad) dari kata-kata Al-Qur'an."], ["Sukun & tasydid", "بِسْمِ رَبِّ", "Huruf mati dan huruf bertasydid dari kata-kata Al-Qur'an."], ["Ayat pendek", "قُلْ هُوَ", "Membaca ayat-ayat pendek utuh dengan suara qari."], ["Ayat bersambung", "الۤمّ", "Membaca surah utuh, ayat demi ayat bersambung sampai selesai."]],
+      sec: { kas: "Kasrah (i)", dam: "Dhammah (u)", mix: "Campuran a–i–u", tan: "Tanwin (an–in–un)", sam: "Huruf sambung", mad: "Kasrah, dhammah & mad", suk: "Sukun (huruf mati)", tas: "Tasydid" },
+      cert: "Sertifikat",
+      certT: "Selamat! Kamu telah menyelesaikan Latihan ala Tilawati Jilid 1–6",
+      name: "Tulis namamu",
+      fullS: "Baca satu surah utuh",
+      taj: "Pelajari hukum tajwid",
+      prog: "halaman selesai",
+      lock: "Selesaikan jilid sebelumnya dulu ya, atau tetap buka"
+    },
+    en: {
+      t: "Tilawati-style practice",
+      s: "Six gradual books: from letters with vowels to reading connected verses fluently. Listen, follow, then repeat!",
+      jil: "Book",
+      pg: "Page",
+      newL: "Meet a new letter",
+      play: "Listen & follow",
+      tir: "Repeat",
+      stop: "Stop",
+      slow: "Slow",
+      mid: "Medium",
+      fast: "Fast",
+      done: "Finish this page",
+      your: "Your turn! 🎤",
+      tap: "Tap to hear",
+      back: "Back",
+      next: "Next page",
+      nextJ: "Go to the next book",
+      note: "App-made practice in the style of the Tilawati method (not the official Tilawati book). Books 1–2 use the phone's Arabic voice; Books 3–6 use real reciter recordings.",
+      J: [["Letters with fathah", "أَ بَ تَ", "Meet the hijaiyah letters one by one with the sound a."], ["Kasrah, dammah & tanwin", "بِ بُ بً", "The sounds i, u and an–in–un."], ["Joined letters & madd", "قَالَ فِيْ", "Joined letters and long vowels from Qur'an words."], ["Sukun & shaddah", "بِسْمِ رَبِّ", "Silent and doubled letters from Qur'an words."], ["Short verses", "قُلْ هُوَ", "Read whole short verses with a reciter."], ["Connected verses", "الۤمّ", "Read whole surahs, verse after verse, to the end."]],
+      sec: { kas: "Kasrah (i)", dam: "Dammah (u)", mix: "Mixed a–i–u", tan: "Tanwin (an–in–un)", sam: "Joined letters", mad: "Kasrah, dammah & madd", suk: "Sukun", tas: "Shaddah" },
+      cert: "Certificate",
+      certT: "Congratulations! You completed the Tilawati-style practice, Books 1–6",
+      name: "Write your name",
+      fullS: "Read a whole surah",
+      taj: "Learn tajwid rules",
+      prog: "pages done",
+      lock: "Finish the previous book first, or open anyway"
+    },
+    de: {
+      t: "Übung im Tilawati-Stil",
+      s: "Sechs Stufen: von Buchstaben mit Vokalen bis zum flüssigen Lesen zusammenhängender Verse. Hören, mitlesen, nachsprechen!",
+      jil: "Band",
+      pg: "Seite",
+      newL: "Neuer Buchstabe",
+      play: "Hören & mitlesen",
+      tir: "Nachsprechen",
+      stop: "Stopp",
+      slow: "Langsam",
+      mid: "Mittel",
+      fast: "Schnell",
+      done: "Seite abschließen",
+      your: "Du bist dran! 🎤",
+      tap: "Antippen zum Hören",
+      back: "Zurück",
+      next: "Nächste Seite",
+      nextJ: "Zum nächsten Band",
+      note: "Übung der App im Stil der Tilawati-Methode (nicht das offizielle Buch). Band 1–2 nutzen die arabische Stimme des Handys, Band 3–6 echte Rezitatoren.",
+      J: [["Buchstaben mit Fatha", "أَ بَ تَ", "Die Buchstaben einzeln mit dem Laut a."], ["Kasra, Damma & Tanwin", "بِ بُ بً", "Die Laute i, u und an–in–un."], ["Verbundene Buchstaben & Madd", "قَالَ فِيْ", "Verbundene Buchstaben und lange Vokale aus Koranwörtern."], ["Sukun & Schadda", "بِسْمِ رَبِّ", "Stumme und verdoppelte Buchstaben aus Koranwörtern."], ["Kurze Verse", "قُلْ هُوَ", "Ganze kurze Verse mit einem Rezitator."], ["Zusammenhängende Verse", "الۤمّ", "Ganze Suren Vers für Vers bis zum Ende."]],
+      sec: { kas: "Kasra (i)", dam: "Damma (u)", mix: "Gemischt a–i–u", tan: "Tanwin (an–in–un)", sam: "Verbundene Buchstaben", mad: "Kasra, Damma & Madd", suk: "Sukun", tas: "Schadda" },
+      cert: "Urkunde",
+      certT: "Glückwunsch! Du hast die Übung im Tilawati-Stil, Band 1–6, abgeschlossen",
+      name: "Schreib deinen Namen",
+      fullS: "Eine ganze Sure lesen",
+      taj: "Tadschwid-Regeln lernen",
+      prog: "Seiten fertig",
+      lock: "Erst den vorherigen Band beenden, oder trotzdem öffnen"
+    }
   };
   const TPT = (k) => (TP_TX[S.lang] || TP_TX.id)[k];
-  const TPS = load("tilp", { done: {}, beat: 900 });
+  const TPS = load("tilp", { done: {}, beat: 900, name: "" });
+  if (!TPS.done) TPS.done = {};
   const saveTPS = () => keep("tilp", TPS);
-  const TP_PAGES = 27;
-  let tpRun = 0, tpCur = 0;
+  const TP_J2 = (() => {
+    const P2 = [], grp = (s) => {
+      const g = [];
+      for (let i = 0; i < 28; i += s) g.push(Array.from({ length: Math.min(s, 28 - i) }, (_, k) => i + k));
+      return g;
+    };
+    grp(4).forEach((g) => P2.push({ sec: "kas", nw: g.map((i) => [i, "i"]), hs: ["i"], pool: g }));
+    grp(4).forEach((g) => P2.push({ sec: "dam", nw: g.map((i) => [i, "u"]), hs: ["u"], pool: g }));
+    grp(10).forEach((g) => P2.push({ sec: "mix", nw: [[g[0], "a"], [g[0], "i"], [g[0], "u"]], hs: ["a", "i", "u"], pool: g }));
+    grp(7).forEach((g) => P2.push({ sec: "tan", nw: [[g[0], "an"], [g[0], "in"], [g[0], "un"]], hs: ["an", "in", "un"], pool: g }));
+    return P2.map((p, n) => {
+      const r = tpRand2(n * 104729 + 7), lines = [];
+      for (let l = 0; l < 7; l++) {
+        const len = 3 + l % 2;
+        lines.push(Array.from({ length: len }, (_, k) => {
+          const li = p.pool[(l * 3 + k * 2 + r(3)) % p.pool.length];
+          const h = p.sec === "kas" || p.sec === "dam" ? k % 3 === 2 ? "a" : p.hs[0] : p.hs[r(p.hs.length)];
+          return { k: "s", li, h };
+        }));
+      }
+      return { sec: p.sec, nw: p.nw, lines };
+    });
+  })();
+  const TP_J5 = () => {
+    if (!window.QDATA) return [];
+    const A2 = [];
+    for (let s = 114; s >= 78 && A2.length < 96; s--) {
+      (QDATA[s - 1] || []).forEach((v, i) => {
+        const n = v[0].split(" ").filter((w) => /[\u0621-\u064A]/.test(w)).length;
+        if (n <= 4 && A2.length < 96) A2.push({ k: "a", s, a: i + 1, ar: v[0], la: v[1] });
+      });
+    }
+    const P2 = [];
+    for (let i = 0; i < A2.length; i += 6) P2.push({ lines: A2.slice(i, i + 6).map((x) => [x]) });
+    return P2;
+  };
+  const TP_J6S = [1, ...Array.from({ length: 37 }, (_, i) => 114 - i)];
+  let TPJ = null;
+  const tpKey = (j, n) => j + "-" + n, tpDoneJ = (j) => tpData2()[j - 1].filter((p, i) => TPS.done[tpKey(j, i + 1)]).length;
+  if (TPS.done && Object.keys(TPS.done).some((k) => !k.includes("-"))) {
+    Object.keys(TPS.done).forEach((k) => {
+      if (!k.includes("-")) {
+        TPS.done["1-" + k] = 1;
+        delete TPS.done[k];
+      }
+    });
+    saveTPS();
+  }
+  let tpRun = 0;
+  const tpWait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const p3t = (x) => String(x).padStart(3, "0");
+  const tpAyahSrc = (s, a) => ["https://everyayah.com/data/Husary_Muallim_128kbps/".concat(p3t(s)).concat(p3t(a), ".mp3"), ...ayahSrc(s, a)];
+  async function tpSay(t) {
+    if (t.k === "s") {
+      tpTTS2(tpAr(t.li, t.h));
+      await tpWait(TPS.beat);
+      return;
+    }
+    const t0 = Date.now();
+    try {
+      if (t.k === "w") await playSrcs2(wordSrc(t.s, t.a, t.w), 1, true);
+      else await playSrcs2(tpAyahSrc(t.s, t.a), 1);
+    } catch (e) {
+      if (e === "fail") {
+        toast2(S.lang === "id" ? "Suara qari butuh internet (atau unduh dulu di menu Unduh)" : S.lang === "de" ? "Rezitation braucht Internet (oder vorher herunterladen)" : "Reciter audio needs internet (or download it first)");
+        throw e;
+      }
+    }
+    return Date.now() - t0;
+  }
+  const GM_TX = {
+    id: {
+      t: "Games Mengaji",
+      s: "Bermain sambil belajar huruf, harakat, dan ayat. Kumpulkan bintang dan hadiah!",
+      g: { balon: ["Pecahkan Balon Huruf", "Dengar nama huruf, lalu pecahkan balon yang benar."], memori: ["Memori Hijaiyah", "Cari pasangan huruf dan namanya."], harakat: ["Tebak Bunyi", "Lihat huruf berharakat, pilih cara bacanya."], susun: ["Susun Ayat", "Urutkan potongan ayat pendek dengan benar."], kereta: ["Kereta Huruf", "Urutkan huruf hijaiyah dari alif sampai ya."] },
+      score: "Skor",
+      best: "Terbaik",
+      again: "Main lagi",
+      menu: "Pilih game",
+      listen: "Dengar lagi",
+      great: "Hebat! Benar!",
+      oops: "Belum tepat, coba lagi ya",
+      fin: "Permainan selesai!",
+      round: "Soal",
+      moves: "Langkah",
+      tapStart: "Ketuk untuk mulai",
+      time: "Waktu"
+    },
+    en: {
+      t: "Recitation Games",
+      s: "Play while learning letters, vowels and verses. Collect stars and gifts!",
+      g: { balon: ["Pop the Letter Balloon", "Hear a letter's name, then pop the right balloon."], memori: ["Hijaiyah Memory", "Find each letter and its name."], harakat: ["Guess the Sound", "See a letter with a vowel, choose how to read it."], susun: ["Build the Verse", "Put the pieces of a short verse in order."], kereta: ["Letter Train", "Order the letters from alif to ya."] },
+      score: "Score",
+      best: "Best",
+      again: "Play again",
+      menu: "Choose a game",
+      listen: "Listen again",
+      great: "Great! Correct!",
+      oops: "Not yet, try again",
+      fin: "Game finished!",
+      round: "Question",
+      moves: "Moves",
+      tapStart: "Tap to start",
+      time: "Time"
+    },
+    de: {
+      t: "Lernspiele",
+      s: "Spielend Buchstaben, Vokale und Verse lernen. Sammle Sterne und Geschenke!",
+      g: { balon: ["Buchstaben-Ballons", "Höre den Namen und lass den richtigen Ballon platzen."], memori: ["Hijaiyah-Memory", "Finde Buchstabe und Namen."], harakat: ["Laut raten", "Buchstabe mit Vokal sehen, Aussprache wählen."], susun: ["Vers bauen", "Teile eines kurzen Verses ordnen."], kereta: ["Buchstabenzug", "Buchstaben von Alif bis Ya ordnen."] },
+      score: "Punkte",
+      best: "Bestwert",
+      again: "Nochmal",
+      menu: "Spiel wählen",
+      listen: "Nochmal hören",
+      great: "Super! Richtig!",
+      oops: "Noch nicht, versuch's nochmal",
+      fin: "Spiel beendet!",
+      round: "Frage",
+      moves: "Züge",
+      tapStart: "Tippen zum Start",
+      time: "Zeit"
+    }
+  };
+  const GMT = (k) => (GM_TX[S.lang] || GM_TX.id)[k];
+  const GMB = load("gmb", {});
+  const saveGMB = () => keep("gmb", GMB);
+  const GM_IC = { balon: "🎈", memori: "🃏", harakat: "🔤", susun: "🧩", kereta: "🚂" };
+  let gmRun = 0;
+  const shuf = (a) => {
+    a = a.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = rnd(i + 1);
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  };
+  const IL_TX = {
+    id: { t: "Pengetahuan Islam", s: "Rukun Islam & Iman, malaikat, 25 nabi, sejarah Nabi Muhammad ﷺ, fikih, dan adab sehari-hari.", quiz: "Kuis", dalil: "Dalil", back: "Semua materi", ulul: "Ulul Azmi", note: "Ringkasan untuk belajar. Untuk perkara khusus, tanyakan kepada guru, ustadz, atau KUA setempat." },
+    en: { t: "Islamic Knowledge", s: "Pillars of Islam & faith, angels, 25 prophets, the Prophet's life ﷺ, fiqh and daily manners.", quiz: "Quiz", dalil: "Evidence", back: "All topics", ulul: "Ulul Azmi", note: "A study summary (texts in Indonesian). For special cases ask a teacher or scholar." },
+    de: { t: "Islamwissen", s: "Säulen des Islam & des Glaubens, Engel, 25 Propheten, Leben des Propheten ﷺ, Fiqh und Umgangsformen.", quiz: "Quiz", dalil: "Beleg", back: "Alle Themen", ulul: "Ulul Azmi", note: "Lernübersicht (Texte auf Indonesisch). Bei Sonderfällen Lehrer oder Gelehrte fragen." }
+  };
+  const ILT = (k) => (IL_TX[S.lang] || IL_TX.id)[k];
+  const ILMU = [
+    {
+      id: "islam",
+      e: "🕋",
+      t: ["Rukun Islam", "Pillars of Islam", "Säulen des Islam"],
+      intro: "Rukun Islam ada lima. Rasulullah ﷺ bersabda: Islam dibangun di atas lima perkara (HR. Bukhari no. 8, Muslim no. 16).",
+      it: [["1. Syahadat", "أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُوْلُ اللّٰهِ", "Bersaksi bahwa tiada Tuhan selain Allah dan Nabi Muhammad adalah utusan Allah."], ["2. Sholat", "", "Mendirikan sholat lima waktu: Subuh, Dzuhur, Ashar, Maghrib, Isya."], ["3. Zakat", "", "Mengeluarkan sebagian harta untuk yang berhak, misalnya zakat fitrah di bulan Ramadhan."], ["4. Puasa Ramadhan", "", "Menahan diri dari makan, minum, dan yang membatalkan, dari terbit fajar sampai maghrib."], ["5. Haji", "", "Berkunjung ke Baitullah di Mekkah bagi yang mampu."]],
+      q: [["Rukun Islam ada berapa?", "5", ["4", "6", "3"]], ["Rukun Islam pertama adalah…", "Syahadat", ["Sholat", "Zakat", "Haji"]], ["Puasa wajib dilakukan di bulan…", "Ramadhan", ["Syawal", "Rajab", "Muharram"]], ["Haji wajib bagi orang yang…", "Mampu", ["Kaya saja", "Sudah tua", "Tinggal di Mekkah"]]]
+    },
+    {
+      id: "iman",
+      e: "💚",
+      t: ["Rukun Iman", "Pillars of Faith", "Säulen des Glaubens"],
+      intro: "Rukun Iman ada enam, sebagaimana jawaban Rasulullah ﷺ kepada Malaikat Jibril (HR. Muslim no. 8).",
+      it: [["1. Iman kepada Allah", "", "Meyakini Allah itu ada, Maha Esa, dan hanya Dia yang disembah."], ["2. Iman kepada malaikat", "", "Meyakini adanya malaikat, makhluk Allah yang diciptakan dari cahaya dan selalu taat."], ["3. Iman kepada kitab-kitab Allah", "", "Taurat, Zabur, Injil, dan Al-Qur'an."], ["4. Iman kepada para rasul", "", "Meyakini para nabi dan rasul utusan Allah, dari Nabi Adam sampai Nabi Muhammad ﷺ."], ["5. Iman kepada hari akhir", "", "Meyakini datangnya hari kiamat, hari kebangkitan, dan pembalasan amal."], ["6. Iman kepada qada dan qadar", "", "Meyakini semua yang terjadi atas ketentuan dan takdir Allah."]],
+      q: [["Rukun Iman ada berapa?", "6", ["5", "4", "7"]], ["Rukun Iman ketiga adalah iman kepada…", "Kitab-kitab Allah", ["Malaikat", "Hari akhir", "Para rasul"]], ["Malaikat diciptakan dari…", "Cahaya", ["Tanah", "Api", "Air"]]]
+    },
+    {
+      id: "malaikat",
+      e: "✨",
+      t: ["10 Malaikat & Tugasnya", "10 Angels & their duties", "10 Engel & ihre Aufgaben"],
+      intro: "Malaikat yang wajib diketahui menurut pelajaran yang umum di Indonesia ada sepuluh.",
+      it: [["Jibril", "جِبْرِيْل", "Menyampaikan wahyu kepada para nabi dan rasul."], ["Mikail", "مِيْكَائِيْل", "Menurunkan hujan dan membagi rezeki atas perintah Allah."], ["Israfil", "إِسْرَافِيْل", "Meniup sangkakala pada hari kiamat."], ["Izrail (Malakul Maut)", "مَلَكُ الْمَوْتِ", "Mencabut nyawa makhluk."], ["Munkar", "مُنْكَر", "Bertanya kepada manusia di alam kubur."], ["Nakir", "نَكِيْر", "Bersama Munkar bertanya di alam kubur."], ["Raqib", "رَقِيْب", "Mencatat amal baik manusia."], ["Atid", "عَتِيْد", "Mencatat amal buruk manusia."], ["Malik", "مَالِك", "Menjaga pintu neraka."], ["Ridwan", "رِضْوَان", "Menjaga pintu surga."]],
+      dal: "QS. Qaf: 17–18 (malaikat pencatat amal); QS. Az-Zukhruf: 77 (Malik)",
+      q: [["Malaikat yang menyampaikan wahyu adalah…", "Jibril", ["Mikail", "Israfil", "Ridwan"]], ["Malaikat penjaga surga adalah…", "Ridwan", ["Malik", "Raqib", "Munkar"]], ["Yang meniup sangkakala adalah…", "Israfil", ["Izrail", "Jibril", "Atid"]], ["Pencatat amal baik adalah…", "Raqib", ["Atid", "Malik", "Nakir"]]]
+    },
+    {
+      id: "nabi",
+      e: "🌟",
+      t: ["25 Nabi & Rasul", "25 Prophets", "25 Propheten"],
+      intro: "Ada 25 nabi dan rasul yang namanya disebut dalam Al-Qur'an dan wajib diketahui. Lima di antaranya bergelar Ulul Azmi karena sangat sabar dan teguh (QS. Al-Ahqaf: 35).",
+      it: [["1. Nabi Adam", "آدَم", "Manusia pertama yang diciptakan Allah."], ["2. Nabi Idris", "إِدْرِيْس", "Dikenal tekun beribadah dan pandai menulis."], ["3. Nabi Nuh ⭐", "نُوْح", "Membuat kapal besar atas perintah Allah; kaumnya yang ingkar ditenggelamkan banjir."], ["4. Nabi Hud", "هُوْد", "Diutus kepada kaum 'Ad."], ["5. Nabi Saleh", "صَالِح", "Diutus kepada kaum Tsamud dengan mukjizat seekor unta betina."], ["6. Nabi Ibrahim ⭐", "إِبْرَاهِيْم", "Tidak terbakar oleh api dan membangun Ka'bah bersama Nabi Ismail."], ["7. Nabi Luth", "لُوْط", "Keponakan Nabi Ibrahim, diutus kepada kaum Sadum."], ["8. Nabi Ismail", "إِسْمَاعِيْل", "Putra Nabi Ibrahim; bersama ibunya Hajar di dekat sumur Zamzam."], ["9. Nabi Ishaq", "إِسْحَاق", "Putra Nabi Ibrahim dari Sarah."], ["10. Nabi Ya'qub", "يَعْقُوْب", "Putra Nabi Ishaq, ayah dua belas putra."], ["11. Nabi Yusuf", "يُوْسُف", "Sangat tampan dan pandai menafsirkan mimpi; menjadi pembesar di Mesir."], ["12. Nabi Ayyub", "أَيُّوْب", "Sangat sabar ketika diuji dengan sakit yang lama."], ["13. Nabi Syu'aib", "شُعَيْب", "Diutus kepada penduduk Madyan, mengajak jujur dalam takaran dan timbangan."], ["14. Nabi Musa ⭐", "مُوْسَى", "Menerima Taurat; tongkatnya membelah laut atas izin Allah."], ["15. Nabi Harun", "هَارُوْن", "Saudara Nabi Musa yang fasih berbicara."], ["16. Nabi Dzulkifli", "ذُو الْكِفْل", "Termasuk orang yang sabar (QS. Al-Anbiya: 85)."], ["17. Nabi Daud", "دَاوُد", "Menerima Zabur; besi menjadi lunak di tangannya."], ["18. Nabi Sulaiman", "سُلَيْمَان", "Putra Nabi Daud; memahami bahasa hewan dan angin tunduk kepadanya."], ["19. Nabi Ilyas", "إِلْيَاس", "Mengajak kaumnya meninggalkan penyembahan berhala Ba'l."], ["20. Nabi Ilyasa'", "الْيَسَع", "Melanjutkan dakwah Nabi Ilyas."], ["21. Nabi Yunus", "يُوْنُس", "Pernah berada di dalam perut ikan besar dan bertobat kepada Allah."], ["22. Nabi Zakariya", "زَكَرِيَّا", "Berdoa meminta keturunan di usia tua, lalu dikaruniai Nabi Yahya."], ["23. Nabi Yahya", "يَحْيَى", "Putra Nabi Zakariya, saleh sejak kecil."], ["24. Nabi Isa ⭐", "عِيْسَى", "Lahir dari Maryam tanpa ayah; menerima Injil."], ["25. Nabi Muhammad ﷺ ⭐", "مُحَمَّد", "Nabi dan rasul terakhir; menerima Al-Qur'an."]],
+      dal: "⭐ = Ulul Azmi: Nuh, Ibrahim, Musa, Isa, Muhammad ﷺ",
+      q: [["Nabi yang membuat kapal besar adalah…", "Nabi Nuh", ["Nabi Musa", "Nabi Yunus", "Nabi Hud"]], ["Nabi yang menerima Taurat adalah…", "Nabi Musa", ["Nabi Daud", "Nabi Isa", "Nabi Ibrahim"]], ["Nabi terakhir adalah…", "Nabi Muhammad ﷺ", ["Nabi Isa", "Nabi Adam", "Nabi Sulaiman"]], ["Nabi yang pernah berada di perut ikan adalah…", "Nabi Yunus", ["Nabi Ayyub", "Nabi Yusuf", "Nabi Luth"]], ["Nabi yang memahami bahasa hewan adalah…", "Nabi Sulaiman", ["Nabi Daud", "Nabi Saleh", "Nabi Idris"]]]
+    },
+    {
+      id: "sirah",
+      e: "🐪",
+      t: ["Sejarah Nabi Muhammad ﷺ", "Life of the Prophet ﷺ", "Leben des Propheten ﷺ"],
+      intro: "Garis waktu singkat kehidupan Rasulullah ﷺ.",
+      it: [["Lahir · Tahun Gajah (± 570 M)", "", "Lahir di Mekkah pada bulan Rabiul Awal. Ayahnya, Abdullah, wafat sebelum beliau lahir; ibunya bernama Aminah."], ["Masa kecil", "", "Disusui oleh Halimah As-Sa'diyah di perkampungan Bani Sa'ad."], ["Usia 6 tahun", "", "Ibunda Aminah wafat; beliau diasuh kakeknya, Abdul Muthalib."], ["Usia 8 tahun", "", "Kakeknya wafat; beliau diasuh pamannya, Abu Thalib."], ["Usia 12 tahun", "", "Ikut berdagang ke negeri Syam bersama Abu Thalib."], ["Usia 25 tahun", "", "Menikah dengan Khadijah binti Khuwailid. Beliau dikenal dengan julukan Al-Amin (yang terpercaya)."], ["Usia 40 tahun (± 610 M)", "", "Menerima wahyu pertama di Gua Hira melalui Malaikat Jibril: QS. Al-'Alaq ayat 1–5."], ["Dakwah", "", "Berdakwah secara sembunyi-sembunyi sekitar tiga tahun, lalu secara terang-terangan."], ["Tahun kesedihan", "", "Khadijah dan Abu Thalib wafat pada tahun yang sama."], ["Isra' Mi'raj", "", "Perjalanan malam dari Masjidil Haram ke Masjidil Aqsa lalu naik ke langit; perintah sholat lima waktu."], ["Hijrah ke Madinah (622 M)", "", "Berhijrah bersama Abu Bakar; menjadi awal kalender Hijriah."], ["Tahun 2 H", "", "Perang Badar; puasa Ramadhan mulai diwajibkan."], ["Tahun 6 H", "", "Perjanjian Hudaibiyah dengan kaum Quraisy."], ["Tahun 8 H", "", "Fathu Makkah: kota Mekkah dibebaskan dengan damai."], ["Tahun 10 H", "", "Haji Wada', haji terakhir beliau."], ["Wafat · 11 H (632 M)", "", "Wafat di Madinah pada usia 63 tahun."]],
+      q: [["Nabi Muhammad ﷺ lahir di kota…", "Mekkah", ["Madinah", "Thaif", "Syam"]], ["Wahyu pertama turun di…", "Gua Hira", ["Gua Tsur", "Masjidil Aqsa", "Madinah"]], ["Istri pertama Nabi ﷺ adalah…", "Khadijah", ["Aisyah", "Hafshah", "Aminah"]], ["Julukan Nabi ﷺ yang berarti terpercaya adalah…", "Al-Amin", ["Al-Faruq", "Ash-Shiddiq", "Dzun Nurain"]], ["Hijrah Nabi ﷺ menuju kota…", "Madinah", ["Mekkah", "Thaif", "Yaman"]]]
+    },
+    {
+      id: "kitab",
+      e: "📖",
+      t: ["Kitab-kitab Allah", "Books of Allah", "Bücher Allahs"],
+      intro: "Allah menurunkan kitab kepada para rasul sebagai petunjuk.",
+      it: [["Taurat", "التَّوْرَاة", "Diturunkan kepada Nabi Musa."], ["Zabur", "الزَّبُوْر", "Diturunkan kepada Nabi Daud."], ["Injil", "الْإِنْجِيْل", "Diturunkan kepada Nabi Isa."], ["Al-Qur'an", "الْقُرْآن", "Diturunkan kepada Nabi Muhammad ﷺ, kitab terakhir dan penyempurna."], ["Shuhuf", "صُحُف", "Lembaran-lembaran wahyu kepada Nabi Ibrahim dan Nabi Musa (QS. Al-A'la: 19)."]],
+      q: [["Kitab Zabur diturunkan kepada…", "Nabi Daud", ["Nabi Musa", "Nabi Isa", "Nabi Ibrahim"]], ["Kitab terakhir adalah…", "Al-Qur'an", ["Injil", "Taurat", "Zabur"]]]
+    },
+    {
+      id: "khulafa",
+      e: "🏛️",
+      t: ["Khulafaur Rasyidin", "Rightly-guided Caliphs", "Rechtgeleitete Kalifen"],
+      intro: "Empat khalifah yang memimpin umat setelah Rasulullah ﷺ wafat.",
+      it: [["Abu Bakar Ash-Shiddiq", "", "Sahabat terdekat Nabi; mengumpulkan mushaf Al-Qur'an."], ["Umar bin Khattab", "", "Bergelar Al-Faruq; menetapkan kalender Hijriah."], ["Utsman bin Affan", "", "Bergelar Dzun Nurain; menyatukan penulisan mushaf Al-Qur'an."], ["Ali bin Abi Thalib", "", "Sepupu dan menantu Nabi; terkenal sangat berilmu."]]
+    },
+    {
+      id: "hijri",
+      e: "🌙",
+      t: ["Bulan Hijriah & Hari Besar", "Hijri months & holy days", "Hidschri-Monate & Feiertage"],
+      intro: "Kalender Hijriah memiliki 12 bulan (QS. At-Taubah: 36).",
+      it: [["Bulan Hijriah", "", "1 Muharram · 2 Shafar · 3 Rabiul Awal · 4 Rabiul Akhir · 5 Jumadil Awal · 6 Jumadil Akhir · 7 Rajab · 8 Sya'ban · 9 Ramadhan · 10 Syawal · 11 Dzulqa'dah · 12 Dzulhijjah"], ["1 Muharram", "", "Tahun Baru Hijriah."], ["10 Muharram", "", "Hari Asyura, disunnahkan berpuasa."], ["12 Rabiul Awal", "", "Peringatan Maulid Nabi ﷺ (tradisi di Indonesia)."], ["27 Rajab", "", "Peringatan Isra' Mi'raj (tradisi di Indonesia)."], ["1 Ramadhan", "", "Awal puasa Ramadhan."], ["17 Ramadhan", "", "Peringatan Nuzulul Qur'an (tradisi di Indonesia)."], ["1 Syawal", "", "Hari Raya Idul Fitri."], ["9 Dzulhijjah", "", "Hari Arafah, disunnahkan berpuasa bagi yang tidak berhaji."], ["10 Dzulhijjah", "", "Hari Raya Idul Adha dan penyembelihan kurban."]]
+    },
+    {
+      id: "nikah",
+      e: "💍",
+      t: ["Fikih Nikah", "Fiqh of Marriage", "Fiqh der Ehe"],
+      intro: "Menikah adalah sunnah Rasulullah ﷺ untuk membangun keluarga yang sakinah, mawaddah, dan rahmah (QS. Ar-Rum: 21).",
+      it: [["Hukum menikah", "", "Pada dasarnya sunnah. Bisa menjadi wajib bagi yang mampu dan khawatir terjerumus zina, dan bisa makruh atau haram bila diniatkan untuk menyakiti atau tidak mampu menunaikan kewajiban."], ["Rukun nikah", "", "(1) calon suami, (2) calon istri, (3) wali dari pihak perempuan, (4) dua orang saksi laki-laki yang adil, (5) ijab dan qabul."], ["Wali", "", "Nikah tidak sah tanpa wali (HR. Abu Dawud no. 2085, Tirmidzi no. 1101). Urutan wali dimulai dari ayah, kakek, lalu saudara laki-laki, dan seterusnya; jika tidak ada, wali hakim."], ["Mahar", "", "Pemberian wajib dari suami kepada istri, menjadi hak penuh istri (QS. An-Nisa: 4). Sebaiknya tidak memberatkan."], ["Perempuan yang haram dinikahi", "", "Disebutkan dalam QS. An-Nisa: 23, misalnya ibu, anak, saudara, bibi, keponakan, ibu susuan, saudara sesusuan, dan mertua."], ["Hak & kewajiban", "", "Suami memberi nafkah, memimpin dengan baik, dan bergaul dengan makruf (QS. An-Nisa: 19). Istri dan suami saling menghormati, menjaga amanah, dan bekerja sama dalam kebaikan."], ["Walimah", "", 'Mengadakan jamuan pernikahan sesuai kemampuan: "Adakanlah walimah walau hanya dengan seekor kambing" (HR. Bukhari no. 5167).'], ["Doa untuk pengantin", "بَارَكَ اللّٰهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِيْ خَيْرٍ", "Semoga Allah memberkahimu dalam suka dan duka, serta mengumpulkan kalian berdua dalam kebaikan (HR. Abu Dawud no. 2130, Tirmidzi no. 1091)."], ["Di Indonesia", "", "Pernikahan dicatatkan di KUA. Usia minimal menikah untuk laki-laki dan perempuan adalah 19 tahun (UU No. 16 Tahun 2019)."]]
+    },
+    {
+      id: "adab",
+      e: "🤝",
+      t: ["Adab & Akhlak", "Manners & character", "Umgangsformen & Charakter"],
+      intro: "Rasulullah ﷺ diutus untuk menyempurnakan akhlak yang mulia (HR. Ahmad no. 8952).",
+      it: [["Adab kepada orang tua", "", 'Berbakti, berkata lembut, tidak berkata "ah", dan mendoakan mereka (QS. Al-Isra: 23–24). Ridha Allah ada pada ridha orang tua (HR. Tirmidzi no. 1899). Setelah mereka wafat, tetap doakan (HR. Muslim no. 1631).'], ["Doa untuk orang tua", "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا", "Ya Tuhanku, sayangilah keduanya sebagaimana mereka menyayangiku di waktu kecil (QS. Al-Isra: 24)."], ["Adab kepada guru", "", "Menghormati, mendengarkan saat guru menjelaskan, sopan saat bertanya, dan mendoakan guru."], ["Adab kepada sesama", "", "Memberi salam (HR. Muslim no. 54), tersenyum itu sedekah (HR. Tirmidzi no. 1956), tidak mengejek (QS. Al-Hujurat: 11), mencintai saudara seperti mencintai diri sendiri (HR. Bukhari no. 13)."], ["Adab kepada tetangga", "", "Memuliakan tetangga dan tidak menyakitinya (HR. Bukhari no. 6018, 6019)."], ["Adab berbicara", "", "Berkata yang baik atau diam (HR. Bukhari no. 6018). Jujur dan tidak bergunjing (QS. Al-Hujurat: 12)."], ["Adab makan & minum", "", "Membaca basmalah, memakai tangan kanan, mengambil yang terdekat (HR. Bukhari no. 5376), tidak mencela makanan (HR. Bukhari no. 5409), lalu memuji Allah."], ["Adab tidur", "", "Berwudhu, berbaring di sisi kanan (HR. Bukhari no. 247), dan berdoa sebelum tidur."], ["Adab di masjid", "", "Masuk dengan kaki kanan sambil berdoa, sholat tahiyatul masjid dua rakaat (HR. Bukhari no. 444), dan menjaga ketenangan."], ["Adab bertamu", "", "Mengucap salam dan meminta izin; bila tiga kali tidak dijawab, pulanglah (HR. Bukhari no. 6245)."], ["Adab kepada alam & hewan", "", "Tidak merusak alam (QS. Al-A'raf: 56) dan menyayangi hewan; seseorang diampuni karena memberi minum anjing yang kehausan (HR. Bukhari no. 2466)."]],
+      q: [["Kepada orang tua kita tidak boleh berkata…", '"Ah"', ['"Terima kasih"', '"Maaf"', '"Tolong"']], ["Tersenyum kepada saudara adalah…", "Sedekah", ["Sia-sia", "Wajib", "Dilarang"]], ["Makan sebaiknya dengan tangan…", "Kanan", ["Kiri", "Dua tangan", "Mana saja"]], ["Masuk masjid dengan kaki…", "Kanan", ["Kiri", "Melompat", "Bebas"]]]
+    }
+  ];
+  const LG_TX = {
+    id: { t: "Lagu Islami Anak", s: "Lagu-lagu ceria untuk menghafal rukun Islam, rukun iman, malaikat, nabi, huruf hijaiyah, dan lainnya. Musik dimainkan aplikasi, ayo bernyanyi bersama!", play: "Putar", pause: "Jeda", loop: "Ulangi", slow: "Pelan", sing: "Ayo bernyanyi!", note: "Lirik dan melodi dibuat khusus untuk aplikasi ini. Musik berupa iringan (tanpa vokal) supaya anak ikut bernyanyi." },
+    en: { t: "Islamic Kids' Songs", s: "Cheerful songs to memorise the pillars, angels, prophets, hijaiyah letters and more. The app plays the music, let's sing along!", play: "Play", pause: "Pause", loop: "Repeat", slow: "Slow", sing: "Let's sing!", note: "Lyrics (Indonesian) and melodies were written for this app. The music is instrumental so children can sing along." },
+    de: { t: "Islamische Kinderlieder", s: "Fröhliche Lieder zum Lernen der Säulen, Engel, Propheten, Buchstaben und mehr. Die App spielt die Musik, singt mit!", play: "Abspielen", pause: "Pause", loop: "Wiederholen", slow: "Langsam", sing: "Singt mit!", note: "Texte (Indonesisch) und Melodien wurden für diese App geschrieben. Instrumental, damit Kinder mitsingen." }
+  };
+  const LGT = (k) => (LG_TX[S.lang] || LG_TX.id)[k];
+  const LAGU = [
+    { id: "islam", e: "🕋", t: "Rukun Islam Ada Lima", bpm: 112, key: 0, seed: 3, l: ["Ayo teman kita bernyanyi", "Rukun Islam ada lima", "Satu syahadat dua sholat", "Tiga zakat untuk berbagi", "Empat puasa Ramadhan", "Lima haji bila mampu", "Rukun Islam ada lima", "Kita amalkan setiap hari"] },
+    { id: "iman", e: "💚", t: "Rukun Iman Ada Enam", bpm: 108, key: 2, seed: 11, l: ["Rukun Iman ada enam", "Mari kita hafalkan", "Iman kepada Allah", "Malaikat dan kitab-Nya", "Iman kepada para rasul", "Dan hari akhir nanti", "Qada qadar yang keenam", "Rukun Iman ada enam"] },
+    { id: "malaikat", e: "✨", t: "Sepuluh Malaikat", bpm: 116, key: 5, seed: 7, l: ["Malaikat ada sepuluh", "Jibril membawa wahyu", "Mikail membagi rezeki", "Israfil tiup sangkakala", "Izrail cabut nyawa", "Munkar Nakir bertanya", "Raqib Atid mencatat amal", "Malik jaga neraka", "Ridwan jaga surga", "Malaikat ada sepuluh"] },
+    { id: "nabi", e: "🌟", t: "Dua Puluh Lima Nabi", bpm: 120, key: 7, seed: 5, l: ["Adam Idris Nuh Hud Saleh", "Ibrahim Luth Ismail", "Ishaq Ya'qub dan Yusuf", "Ayyub Syu'aib Musa Harun", "Dzulkifli Daud Sulaiman", "Ilyas Ilyasa' Yunus", "Zakariya Yahya Isa", "Muhammad nabi terakhir", "Dua puluh lima nabi rasul", "Mari kita teladani"] },
+    { id: "hija", e: "🔤", t: "Alif Ba Ta", bpm: 116, key: 4, seed: 9, l: ["Alif Ba Ta Tsa Jim Ha Kho", "Dal Dzal Ro Zai Sin Syin", "Shod Dhod Tho Zho Ain Ghoin", "Fa Qof Kaf Lam Mim Nun", "Wau Ha Hamzah dan Ya", "Huruf hijaiyah ayo dibaca"] },
+    { id: "sholat", e: "🕌", t: "Sholat Lima Waktu", bpm: 104, key: 9, seed: 13, l: ["Subuh dua rakaat", "Dzuhur empat rakaat", "Ashar empat rakaat", "Maghrib tiga rakaat", "Isya empat rakaat", "Jumlahnya tujuh belas", "Sholat lima waktu", "Jangan sampai terlewat"] },
+    { id: "bulan", e: "🌙", t: "Dua Belas Bulan Hijriah", bpm: 112, key: 2, seed: 17, l: ["Muharram Shafar", "Rabiul Awal Rabiul Akhir", "Jumadil Awal Jumadil Akhir", "Rajab dan Sya'ban", "Ramadhan Syawal", "Dzulqa'dah Dzulhijjah", "Dua belas bulan Hijriah", "Ayo kita hafalkan"] },
+    { id: "wudhu", e: "💧", t: "Ayo Berwudhu", bpm: 110, key: 7, seed: 21, l: ["Niat dulu dalam hati", "Basuh tangan tiga kali", "Kumur-kumur hidung juga", "Basuh muka tiga kali", "Tangan sampai siku", "Usap kepala dan telinga", "Basuh kaki sampai mata kaki", "Wudhu selesai siap sholat"] }
+  ];
+  const lgSyl = (w) => Math.max(1, (w.toLowerCase().match(/[aiueo]+/g) || []).length);
+  let LGP = null;
   const PS_TX = {
     id: {
       t: "Puasa",
@@ -12510,12 +13976,15 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
       toImsak: "menuju imsak",
       ram: "Ramadhan hari ke-",
       noLoc: "Atur lokasi di Jadwal Sholat agar jam imsak & berbuka tepat.",
-      tabs: { hari: "Hari ini", niat: "Niat", doa: "Doa", jenis: "Jenis puasa", fiqih: "Pembatal & sunnah" },
+      tabs: { hari: "Hari ini", imsak: "Imsakiyah", niat: "Niat", doa: "Doa", jenis: "Jenis puasa", fiqih: "Pembatal & sunnah" },
       act: "Kegiatan hari ini",
       actS: "Centang yang sudah dikerjakan. Tersimpan di HP.",
       acts: { sahur: "Makan sahur", puasa: "Berpuasa sampai maghrib", sholat: "Sholat 5 waktu", tarawih: "Sholat tarawih / malam", tilawah: "Tilawah Al-Qur'an", sedekah: "Sedekah", zikir: "Zikir pagi & petang", doa: "Doa berbuka", lisan: "Menjaga lisan & sikap" },
       month: "Catatan 30 hari",
       full: "hari penuh",
+      imT: "Jadwal Imsakiyah 30 hari",
+      imS: "Imsak 10 menit sebelum Subuh. Waktu mengikuti metode di Jadwal Sholat.",
+      imP: "Simpan / cetak (PDF)",
       listen: "Dengar",
       kidT: "Puasa juga bisa bertahap! Setengah hari pun tetap dapat bintang ⭐",
       half: "Puasa setengah hari",
@@ -12533,12 +14002,15 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
       toImsak: "until imsak",
       ram: "Ramadan day ",
       noLoc: "Set your location in Prayer Times for accurate imsak & iftar times.",
-      tabs: { hari: "Today", niat: "Intention", doa: "Duas", jenis: "Types", fiqih: "Invalidators & sunnah" },
+      tabs: { hari: "Today", imsak: "Imsakiyah", niat: "Intention", doa: "Duas", jenis: "Types", fiqih: "Invalidators & sunnah" },
       act: "Today's activities",
       actS: "Tick what you've done. Saved on the phone.",
       acts: { sahur: "Eat suhoor", puasa: "Fast until maghrib", sholat: "5 daily prayers", tarawih: "Tarawih / night prayer", tilawah: "Qur'an recitation", sedekah: "Charity", zikir: "Morning & evening dhikr", doa: "Iftar dua", lisan: "Guard tongue & manners" },
       month: "30-day record",
       full: "full days",
+      imT: "30-day Imsakiyah timetable",
+      imS: "Imsak is 10 minutes before Fajr. Times follow the method in Prayer Times.",
+      imP: "Save / print (PDF)",
       listen: "Listen",
       kidT: "Fasting can grow step by step! Even half a day earns a star ⭐",
       half: "Half-day fast",
@@ -12556,12 +14028,15 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
       toImsak: "bis Imsak",
       ram: "Ramadan, Tag ",
       noLoc: "Ort unter Gebetszeiten einstellen für genaue Zeiten.",
-      tabs: { hari: "Heute", niat: "Absicht", doa: "Bittgebete", jenis: "Arten", fiqih: "Was bricht & Sunna" },
+      tabs: { hari: "Heute", imsak: "Imsakiyah", niat: "Absicht", doa: "Bittgebete", jenis: "Arten", fiqih: "Was bricht & Sunna" },
       act: "Heutige Aktivitäten",
       actS: "Erledigtes abhaken. Wird auf dem Handy gespeichert.",
       acts: { sahur: "Suhur essen", puasa: "Bis Maghrib fasten", sholat: "5 Pflichtgebete", tarawih: "Tarawih / Nachtgebet", tilawah: "Koranrezitation", sedekah: "Spende", zikir: "Morgen- & Abenddhikr", doa: "Iftar-Bittgebet", lisan: "Zunge & Verhalten hüten" },
       month: "30-Tage-Übersicht",
       full: "volle Tage",
+      imT: "Imsakiyah für 30 Tage",
+      imS: "Imsak 10 Minuten vor Fadschr. Zeiten nach der Methode unter Gebetszeiten.",
+      imP: "Speichern / drucken (PDF)",
       listen: "Anhören",
       kidT: "Fasten kann man Schritt für Schritt lernen! Auch ein halber Tag gibt einen Stern ⭐",
       half: "Halbtags gefastet",
@@ -12605,7 +14080,7 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
   let psTab = "hari", psTick = null;
   const TTSK = /* @__PURE__ */ new Set(
     /*TTSKEYS*/
-    ["93b27c26", "1k3ybdb2z", "18o8xq6v", "ld4u4l16", "15wqx6f2c", "lugn1o3m", "9mlpmvq", "1o0bk5jq", "tuspxe15", "1swq7bs11", "ctio701m", "429dzqu", "5a2w5i10", "zowigvi", "b4w8ky12", "nafiry1y", "1kw16tr1k", "1mku92z7", "vd0og319", "105zpxpj", "lwcqmt14", "vzif4ct", "1a8hupc1g", "1r342vzl", "1yuskvyj", "19li87y1q", "1w9li6i1e", "u8s4is5i", "1l07r4y5g", "4wl0v444", "mrvsvo2c", "19nsvps1h", "1lf6xsxg", "1vt638io", "kda9t418", "1gbqx5217", "1uq08zv38", "1b5c30ce", "8066twj", "5m1a8111", "tsl6rqo", "1ytfsxwt", "1nt0bb9g", "d5po0y11", "1a25vnu12", "17s44w916", "6czvfy11", "g95puvy", "1t9g2j313", "nu5i8r15", "1fxjz689", "dq9whs8", "snc0qi8", "p5xa86c", "1jheslja", "1qeuip4f", "14do7weu", "1cptkvxj", "zrreqte", "161tejt1i", "1c46sw3l", "1qqzsbck", "fdtidr13", "1da0d3x1b", "lyh4et12", "1mpc3zq12", "1rhpmt6u", "bzlib6g", "v3hb9pt", "lzmndeo", "4dm8muz", "17kaqqb4r", "1mp3dh33f", "1g1m07ce", "1ny8ig4q", "1g152upe", "143zmm812", "1e2g6bk3t", "qlzjgh3p", "176xg6k25", "1kzhkbwk", "3opg023x", "ko8ef516", "1dyqhg319", "ot11uq19", "dttb471a", "w0dco1a", "1yatd33x", "1ygfuk0v", "fevy7lq", "1f5yuwhr", "1384yyfo", "1gstc1zz", "cx73dku", "jmprl4r", "n8loz2r", "9rrroiv", "qp2nvp10", "1ijtyxi1c", "maw090r", "18zpsuf10", "1oo5fvq1d", "r5i87x11", "1lbkton7a", "1ofd5jg1l", "bgssy79", "1kke46zg", "1dmgczoy", "10yhbjvs", "rwr2wzr", "yy69odr", "1k6lvdxm", "936r3lv", "1kflepv1f", "187zjek1j", "6wmugx7"]
+    ["93b27c26", "1k3ybdb2z", "18o8xq6v", "ld4u4l16", "15wqx6f2c", "lugn1o3m", "9mlpmvq", "1o0bk5jq", "tuspxe15", "1swq7bs11", "ctio701m", "429dzqu", "5a2w5i10", "zowigvi", "b4w8ky12", "nafiry1y", "1kw16tr1k", "1mku92z7", "vd0og319", "105zpxpj", "lwcqmt14", "vzif4ct", "1a8hupc1g", "1r342vzl", "1yuskvyj", "19li87y1q", "1w9li6i1e", "u8s4is5i", "1l07r4y5g", "4wl0v444", "mrvsvo2c", "19nsvps1h", "1lf6xsxg", "1vt638io", "kda9t418", "1gbqx5217", "1uq08zv38", "1b5c30ce", "8066twj", "5m1a8111", "tsl6rqo", "1ytfsxwt", "1nt0bb9g", "d5po0y11", "1a25vnu12", "17s44w916", "6czvfy11", "g95puvy", "1t9g2j313", "nu5i8r15", "1fxjz689", "dq9whs8", "snc0qi8", "p5xa86c", "1jheslja", "1qeuip4f", "14do7weu", "1cptkvxj", "zrreqte", "161tejt1i", "1c46sw3l", "1qqzsbck", "fdtidr13", "1da0d3x1b", "lyh4et12", "1mpc3zq12", "1rhpmt6u", "bzlib6g", "v3hb9pt", "lzmndeo", "4dm8muz", "17kaqqb4r", "1mp3dh33f", "1g1m07ce", "1ny8ig4q", "1g152upe", "143zmm812", "1e2g6bk3t", "qlzjgh3p", "176xg6k25", "1kzhkbwk", "3opg023x", "ko8ef516", "1dyqhg319", "ot11uq19", "dttb471a", "w0dco1a", "1yatd33x", "1ygfuk0v", "fevy7lq", "1f5yuwhr", "1384yyfo", "1gstc1zz", "cx73dku", "jmprl4r", "n8loz2r", "9rrroiv", "qp2nvp10", "1ijtyxi1c", "maw090r", "18zpsuf10", "1oo5fvq1d", "r5i87x11", "1lbkton7a", "1ofd5jg1l", "bgssy79", "1kke46zg", "1dmgczoy", "10yhbjvs", "rwr2wzr", "yy69odr", "1k6lvdxm", "936r3lv", "1kflepv1f", "187zjek1j", "6wmugx7", "1uxp92l12", "5476gj8", "tdhxbk7", "1f7f0j9n"]
   );
   const ttsKey = (t) => {
     const s = String(t || "").replace(/[^\u0621-\u063A\u0641-\u064A\u0671]/g, "");
@@ -12686,6 +14161,7 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
     ASMA.forEach((a) => add(a[0]));
     PS_NIAT.forEach((d) => add(d.ar));
     PS_DOA.forEach((d) => add(d.ar));
+    ILMU.forEach((x) => x.it.forEach((i) => add(i[1])));
     LNAME.forEach(add);
     HARAKAT.forEach((h) => add(h[0]));
     const seen = /* @__PURE__ */ new Set();
