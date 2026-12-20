@@ -8,6 +8,7 @@ import android.hardware.Sensor;
 import android.hardware.SensorEvent;
 import android.hardware.SensorEventListener;
 import android.hardware.SensorManager;
+import android.net.Uri;
 import android.os.Build;
 import android.speech.tts.TextToSpeech;
 import android.webkit.JavascriptInterface;
@@ -117,6 +118,15 @@ public class Bridge implements SensorEventListener {
     }
 
     /** Layanan latar agar murottal tetap berbunyi saat layar mati. */
+    @JavascriptInterface
+    public void open(String url) {
+        try {
+            Intent i = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
+            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            ctx.startActivity(i);
+        } catch (Exception e) { /* tidak ada aplikasi yang bisa membuka */ }
+    }
+
     @JavascriptInterface
     public void bg(boolean on, String text) {
         Intent i = new Intent(ctx, PlayService.class);
