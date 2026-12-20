@@ -1261,6 +1261,197 @@ button.mis {
 body.kids .psd.ok {
   animation: 2.4s ease-in-out infinite bob;
 }
+
+.tpcta {
+  color: #fff;
+  border: 0;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  display: flex;
+  background: linear-gradient(120deg, #ff6b6b, #f06595 45%, #845ef7) !important;
+}
+
+.tpcta .ar {
+  flex: none;
+  font-size: 30px;
+}
+
+.tpcta small {
+  opacity: .9;
+}
+
+.tpgrid {
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 10px;
+  display: grid;
+}
+
+.tpb {
+  color: #fff;
+  background: var(--c);
+  border-radius: 20px;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 12px 6px;
+  text-decoration: none;
+  display: flex;
+  box-shadow: 0 6px rgba(0, 0, 0, .15);
+}
+
+.tpb .ar {
+  margin-top: -6px;
+  font-size: 30px;
+  line-height: 2;
+}
+
+.tpb small {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.tpb.ok {
+  outline: 3px solid #ffd43b;
+}
+
+body.kids .tpb {
+  animation: 3s ease-in-out infinite bob;
+}
+
+body.kids .tpb:nth-child(2n) {
+  animation-delay: .6s;
+}
+
+.tpnew {
+  text-align: center;
+}
+
+.tpnl {
+  justify-content: center;
+  gap: 14px;
+  margin-top: 6px;
+  display: flex;
+}
+
+.tpbig {
+  font: inherit;
+  color: inherit;
+  background: color-mix(in srgb,var(--acc) 22%,var(--card));
+  box-shadow: 0 6px 0 color-mix(in srgb,var(--acc) 45%,transparent);
+  border: 0;
+  border-radius: 22px;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 18px;
+  display: flex;
+}
+
+.tpbig .ar {
+  color: var(--pri);
+  margin-bottom: 10px;
+  font-size: 64px;
+  line-height: 1.9;
+}
+
+.tppage {
+  padding: 10px;
+}
+
+.tpline {
+  border-bottom: 1px dashed var(--line);
+  border-radius: 14px;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 4px;
+  transition: background .3s;
+  display: flex;
+}
+
+.tpline:last-child {
+  border: 0;
+}
+
+.tpline.turn {
+  background: color-mix(in srgb,var(--acc) 22%,transparent);
+}
+
+.tpno {
+  background: color-mix(in srgb,var(--pri) 12%,transparent);
+  border-radius: 50%;
+  flex: 0 0 26px;
+  place-items: center;
+  height: 26px;
+  font-size: 12px;
+  font-weight: 800;
+  display: grid;
+}
+
+.tpsy {
+  flex-direction: row-reverse;
+  flex: 1;
+  justify-content: space-around;
+  gap: 6px;
+  display: flex;
+}
+
+.tps {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-radius: 16px;
+  flex-direction: column;
+  align-items: center;
+  min-width: 54px;
+  padding: 4px 6px;
+  transition: transform .15s, background .15s;
+  display: flex;
+}
+
+.tps .ar {
+  font-size: 44px;
+  line-height: 2;
+}
+
+.tps small {
+  opacity: .7;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.tps.nw .ar {
+  color: #e8590c;
+}
+
+.tps.on {
+  background: linear-gradient(135deg, #ffd43b, #ffa94d);
+  transform: scale(1.15);
+  box-shadow: 0 6px 14px rgba(255, 169, 77, .45);
+}
+
+.tps.hop, .tpbig.hop {
+  animation: .5s cheer;
+}
+
+.tpmsg {
+  text-align: center;
+  min-height: 30px;
+  margin: 8px 0;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.tpctl {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+#tpdone.glow {
+  animation: 1s ease-in-out infinite tpulse;
+  box-shadow: 0 0 0 4px #ffd43b;
+}
 </style>
 <style>:root {
   --lightningcss-light: initial;
@@ -7226,7 +7417,7 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
     app.className = "view";
     void app.offsetWidth;
     app.className = "view";
-    ({ home: vHome2, hija: vHija2, tajwid: vTaj2, quran: vQuran2, baca: vBaca, scroll: vScroll, mur: vMur2, sholat: vSholat2, kiblat: vKiblat2, zikir: vZikir2, hadits: vHadits2, doa: vDoa2, lisensi: vLisensi2, hafal: vHafal, yasin: vYasin, tahlil: vTahlil, tatacara: vTatacara2, hadiah: vHadiah2, puasa: vPuasa2, tilawati: vTilawati2, unduh: vUnduh, asma: vAsma2, kalender: vKalender2, zakat: vZakat2, masjid: vMasjid2, keluarga: vKeluarga2, juzamma: vJuzAmma2, iqro: vIqro2 }[v] || vHome2)(h);
+    ({ home: vHome2, hija: vHija2, tajwid: vTaj2, quran: vQuran2, baca: vBaca, scroll: vScroll, mur: vMur2, sholat: vSholat2, kiblat: vKiblat2, zikir: vZikir2, hadits: vHadits2, doa: vDoa2, lisensi: vLisensi2, hafal: vHafal, yasin: vYasin, tahlil: vTahlil, tatacara: vTatacara2, hadiah: vHadiah2, tilp: vTilP2, puasa: vPuasa2, tilawati: vTilawati2, unduh: vUnduh, asma: vAsma2, kalender: vKalender2, zakat: vZakat2, masjid: vMasjid2, keluarga: vKeluarga2, juzamma: vJuzAmma2, iqro: vIqro2 }[v] || vHome2)(h);
     scrollTo(0, 0);
   }, sheet2 = function(html, onClose) {
     const o = document.createElement("div");
@@ -8861,7 +9052,7 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
     }, 40);
   }, vTilawati2 = function() {
     const MJ = QARI.filter((q) => /Mujawwad/.test(q[0]));
-    app.innerHTML = "".concat(lnTabs("tilawati"), '<section class="rhead"><div class="ar">تِلَاوَتِيْ</div><b>').concat(esc(AUT("til")), "</b><br><small>").concat(esc(AUT("tilS")), "</small></section>\n ").concat(kidHello2(TLT("tirS")), '\n <div class="card"><b>').concat(esc(TLT("m")), '</b><p style="margin:6px 0 0">').concat(esc(TLT("mS")), "</p></div>\n <h2>").concat(esc(TLT("path")), '</h2><div class="tpath">').concat(TLT("steps").map((s, i) => '<a class="card tstep" href="'.concat(s[2], '" style="--c:').concat(JCOL[i % 8], '"><span class="tsn">').concat(i + 1, "</span><span><b>").concat(esc(s[0]), "</b><small>").concat(esc(s[1]), "</small></span></a>")).join(""), '</div>\n <div class="card tirc" id="tirc"><div class="row" style="justify-content:space-between;align-items:center"><b>🦜 ').concat(esc(TLT("tir")), '</b><span class="chip on">').concat(esc(TLT("slowV")), '</span></div>\n  <p class="sm mut" style="margin:4px 0 8px">').concat(esc(TLT("tirS")), '</p>\n  <label class="fld"><span>').concat(esc(L("surah")), '</span><select id="tirs">').concat(TIR_SUR.map((s) => '<option value="'.concat(s, '"').concat(TIR.s === s ? " selected" : "", ">").concat(s, ". ").concat(esc(sName(s)), "</option>")).join(""), '</select></label>\n  <label class="fld"><span>').concat(esc(TLT("voice")), '</span><select id="tirv">').concat(TIR_V.map((v) => '<option value="'.concat(v[0], '"').concat(TIR.v === v[0] ? " selected" : "", ">").concat(esc(v[1]), "</option>")).join(""), '</select></label>\n  <div class="tirst" id="tirst" hidden><div class="tirmsg" id="tirmsg"></div><div class="ar tirar" id="tirar"></div><div class="dlat" id="tirla"></div><div class="tirbar"><i id="tirbi"></i></div></div>\n  <button class="btn a" id="tirgo" style="width:100%;margin-top:8px">').concat(ic("play")).concat(esc(TLT("start")), '</button></div>\n <div class="card"><b>💡 ').concat(esc(TLT("tips")), '</b><ul class="tips">').concat(TLT("tipL").map((t) => "<li>".concat(esc(t), "</li>")).join(""), "</ul></div>\n <h2>").concat(esc(TLT("mu")), '</h2><p class="mut" style="margin-top:-4px">').concat(esc(TLT("muS")), "</p>\n ").concat(MJ.map((q) => '<div class="card prow"><span class="pic">'.concat(ic("ear"), '</span><b style="flex:1">').concat(esc(q[1]), '</b><button class="btn').concat(S.qari === q[0] ? " a" : " g", '" data-uq="').concat(q[0], '">').concat(S.qari === q[0] ? ic("check") : "").concat(esc(TLT("use")), "</button></div>")).join(""), '\n <div class="row" style="flex-wrap:wrap;gap:8px;margin:8px 0">').concat([1, 36, 55, 67, 78, 93, 94].map((s) => '<a class="chip" href="#baca-s'.concat(s, '">').concat(esc(sName(s)), "</a>")).join(""), "</div>\n <h2>").concat(esc(TLT("mq")), '</h2><p class="mut" style="margin-top:-4px">').concat(esc(TLT("mqS")), '</p>\n <div class="mqg">').concat(MAQAM.map((m) => '<div class="card"><b>'.concat(esc(m[0]), '</b> <span class="ar" style="font-size:22px;color:var(--pri)">').concat(esc(m[1]), '</span><p class="sm" style="margin:4px 0 0">').concat(esc(T3(m[2])), "</p></div>")).join(""), "</div>\n <h2>").concat(esc(TLT("ref")), "</h2>").concat(TIL_REF.map((r) => '<a class="card prow" href="'.concat(r[2], '" target="_blank" rel="noopener"><span class="pic">').concat(ic("book"), '</span><span style="flex:1"><b>').concat(esc(r[0]), '</b><br><small class="mut">').concat(esc(r[1]), "</small></span>›</a>")).join(""));
+    app.innerHTML = "".concat(lnTabs("tilawati"), '<section class="rhead"><div class="ar">تِلَاوَتِيْ</div><b>').concat(esc(AUT("til")), "</b><br><small>").concat(esc(AUT("tilS")), "</small></section>\n ").concat(kidHello2(TLT("tirS")), '\n <a class="card tpcta" href="#tilp"><span class="ar">أَ بَ تَ</span><span><b>').concat(esc(TPT("t")), "</b><br><small>").concat(esc(TPT("s")), '</small></span>›</a>\n <div class="card"><b>').concat(esc(TLT("m")), '</b><p style="margin:6px 0 0">').concat(esc(TLT("mS")), "</p></div>\n <h2>").concat(esc(TLT("path")), '</h2><div class="tpath">').concat(TLT("steps").map((s, i) => '<a class="card tstep" href="'.concat(s[2], '" style="--c:').concat(JCOL[i % 8], '"><span class="tsn">').concat(i + 1, "</span><span><b>").concat(esc(s[0]), "</b><small>").concat(esc(s[1]), "</small></span></a>")).join(""), '</div>\n <div class="card tirc" id="tirc"><div class="row" style="justify-content:space-between;align-items:center"><b>🦜 ').concat(esc(TLT("tir")), '</b><span class="chip on">').concat(esc(TLT("slowV")), '</span></div>\n  <p class="sm mut" style="margin:4px 0 8px">').concat(esc(TLT("tirS")), '</p>\n  <label class="fld"><span>').concat(esc(L("surah")), '</span><select id="tirs">').concat(TIR_SUR.map((s) => '<option value="'.concat(s, '"').concat(TIR.s === s ? " selected" : "", ">").concat(s, ". ").concat(esc(sName(s)), "</option>")).join(""), '</select></label>\n  <label class="fld"><span>').concat(esc(TLT("voice")), '</span><select id="tirv">').concat(TIR_V.map((v) => '<option value="'.concat(v[0], '"').concat(TIR.v === v[0] ? " selected" : "", ">").concat(esc(v[1]), "</option>")).join(""), '</select></label>\n  <div class="tirst" id="tirst" hidden><div class="tirmsg" id="tirmsg"></div><div class="ar tirar" id="tirar"></div><div class="dlat" id="tirla"></div><div class="tirbar"><i id="tirbi"></i></div></div>\n  <button class="btn a" id="tirgo" style="width:100%;margin-top:8px">').concat(ic("play")).concat(esc(TLT("start")), '</button></div>\n <div class="card"><b>💡 ').concat(esc(TLT("tips")), '</b><ul class="tips">').concat(TLT("tipL").map((t) => "<li>".concat(esc(t), "</li>")).join(""), "</ul></div>\n <h2>").concat(esc(TLT("mu")), '</h2><p class="mut" style="margin-top:-4px">').concat(esc(TLT("muS")), "</p>\n ").concat(MJ.map((q) => '<div class="card prow"><span class="pic">'.concat(ic("ear"), '</span><b style="flex:1">').concat(esc(q[1]), '</b><button class="btn').concat(S.qari === q[0] ? " a" : " g", '" data-uq="').concat(q[0], '">').concat(S.qari === q[0] ? ic("check") : "").concat(esc(TLT("use")), "</button></div>")).join(""), '\n <div class="row" style="flex-wrap:wrap;gap:8px;margin:8px 0">').concat([1, 36, 55, 67, 78, 93, 94].map((s) => '<a class="chip" href="#baca-s'.concat(s, '">').concat(esc(sName(s)), "</a>")).join(""), "</div>\n <h2>").concat(esc(TLT("mq")), '</h2><p class="mut" style="margin-top:-4px">').concat(esc(TLT("mqS")), '</p>\n <div class="mqg">').concat(MAQAM.map((m) => '<div class="card"><b>'.concat(esc(m[0]), '</b> <span class="ar" style="font-size:22px;color:var(--pri)">').concat(esc(m[1]), '</span><p class="sm" style="margin:4px 0 0">').concat(esc(T3(m[2])), "</p></div>")).join(""), "</div>\n <h2>").concat(esc(TLT("ref")), "</h2>").concat(TIL_REF.map((r) => '<a class="card prow" href="'.concat(r[2], '" target="_blank" rel="noopener"><span class="pic">').concat(ic("book"), '</span><span style="flex:1"><b>').concat(esc(r[0]), '</b><br><small class="mut">').concat(esc(r[1]), "</small></span>›</a>")).join(""));
     $$("[data-uq]").forEach((b) => b.onclick = () => {
       S.qari = b.dataset.uq;
       try {
@@ -9030,6 +9221,124 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
         b._t = setTimeout(() => t.hidden = true, 2600);
       };
     }
+  }, tpPage2 = function(n) {
+    const nw = n === 1 ? [0, 1] : [n], known = Array.from({ length: n + 1 }, (_, i) => i);
+    let seed = n * 7919 + 13;
+    const r = (m) => {
+      seed = seed * 1103515245 + 12345 & 2147483647;
+      return seed % m;
+    };
+    const pick = () => known[r(known.length)], N = () => nw[r(nw.length)];
+    const pats = [[N, N, 0], [N, pick, 0], [pick, N, 0], [N, pick, N], [pick, N, pick], [N, N, pick], [pick, pick, N, N], [N, pick, N, pick]];
+    const lines = pats.map((p) => p.filter(Boolean).map((f) => f()));
+    return { nw, lines };
+  }, tpSay2 = function(i) {
+    const s = TP_L[i][0], N = window.Native;
+    if (N && N.speak) {
+      try {
+        N.speak(s);
+      } catch (e) {
+      }
+      return;
+    }
+    try {
+      if (!("speechSynthesis" in window)) return;
+      const u = new SpeechSynthesisUtterance(s);
+      u.lang = "ar-SA";
+      u.rate = 0.75;
+      const v = speechSynthesis.getVoices().find((x) => /^ar/i.test(x.lang));
+      if (v) u.voice = v;
+      speechSynthesis.cancel();
+      speechSynthesis.speak(u);
+    } catch (e) {
+    }
+  }, tpStop2 = function() {
+    tpRun = 0;
+    try {
+      ttsStop2();
+    } catch (e) {
+    }
+    $$(".tps.on").forEach((x) => x.classList.remove("on"));
+    const b = $("#tpmsg");
+    if (b) b.textContent = "";
+    $$("[data-tpgo]").forEach((b2) => b2.classList.remove("on"));
+  }, vTilP2 = function(h) {
+    const m = h && h.match(/^tilp-(\d+)/);
+    tpStop2();
+    if (!m) {
+      const done = Object.keys(TPS.done).length;
+      app.innerHTML = "".concat(lnTabs("tilawati"), '<section class="rhead tprh"><div class="ar">أَ بَ تَ</div><b>').concat(esc(TPT("t")), "</b><br><small>").concat(esc(TPT("s")), "</small></section>\n  ").concat(typeof kidHello2 === "function" ? kidHello2() : "", '\n  <p class="sm mut">⭐ ').concat(done, " / ").concat(TP_PAGES, '</p><div class="tpgrid">').concat(Array.from({ length: TP_PAGES }, (_, i) => {
+        const n2 = i + 1, p2 = tpPage2(n2);
+        return '<a class="tpb'.concat(TPS.done[n2] ? " ok" : "", '" href="#tilp-').concat(n2, '" style="--c:').concat(JCOL[i % 8], '"><span class="ar">').concat(p2.nw.map((x) => TP_L[x][0]).join(" "), "</span><small>").concat(esc(TPT("pg")), " ").concat(n2).concat(TPS.done[n2] ? " ⭐" : "", "</small></a>");
+      }).join(""), '</div>\n  <p class="sm mut" style="margin-top:10px">').concat(esc(TPT("note")), "</p>");
+      return;
+    }
+    const n = Math.max(1, Math.min(TP_PAGES, +m[1])), p = tpPage2(n);
+    app.innerHTML = '<div class="row" style="justify-content:space-between;align-items:center"><a class="btn g sm2" href="#tilp">'.concat(ic("back")).concat(esc(TPT("back")), "</a><b>").concat(esc(TPT("pg")), " ").concat(n, " / ").concat(TP_PAGES, '</b></div>\n <div class="card tpnew"><small>').concat(esc(TPT("newL")), '</small><div class="tpnl">').concat(p.nw.map((i) => '<button class="tpbig" data-tpl="'.concat(i, '"><span class="ar">').concat(TP_L[i][0], "</span><b>").concat(esc(TP_L[i][2]), "</b><small>").concat(esc(TP_L[i][1]), "</small></button>")).join(""), "</div></div>\n ").concat(typeof kidHello2 === "function" ? kidHello2(TPT("tap")) : "", '\n <div class="card tppage">').concat(p.lines.map((ln, li) => '<div class="tpline" data-li="'.concat(li, '"><span class="tpno">').concat(li + 1, '</span><div class="tpsy">').concat(ln.map((x, k) => '<button class="tps'.concat(p.nw.includes(x) ? " nw" : "", '" data-tpl="').concat(x, '" data-k="').concat(li, "-").concat(k, '"><span class="ar">').concat(TP_L[x][0], "</span><small>").concat(esc(TP_L[x][1]), "</small></button>")).join(""), "</div></div>")).join(""), '</div>\n <div class="tpmsg" id="tpmsg"></div>\n <div class="row tpctl"><button class="btn a" data-tpgo="play">').concat(ic("play")).concat(esc(TPT("play")), '</button><button class="btn g" data-tpgo="tir">🦜 ').concat(esc(TPT("tir")), '</button><button class="btn g" id="tpst">').concat(ic("stop")).concat(esc(TPT("stop")), '</button></div>\n <div class="tabs" style="justify-content:center">').concat([[1300, "slow"], [900, "mid"], [650, "fast"]].map(([v, k]) => '<button class="tab'.concat(TPS.beat === v ? " on" : "", '" data-beat="').concat(v, '">').concat(esc(TPT(k)), "</button>")).join(""), '</div>\n <button class="btn a" id="tpdone" style="width:100%;margin-top:10px">').concat(TPS.done[n] ? "⭐ " : "").concat(esc(TPT("done")), "</button>\n ").concat(n < TP_PAGES ? '<a class="btn g" href="#tilp-'.concat(n + 1, '" style="width:100%;margin-top:8px">').concat(esc(TPT("next")), " ›</a>") : "");
+    $$("[data-tpl]").forEach((b) => b.onclick = () => {
+      if (tpRun) return;
+      tpSay2(+b.dataset.tpl);
+      b.classList.remove("hop");
+      void b.offsetWidth;
+      b.classList.add("hop");
+    });
+    $$("[data-beat]").forEach((b) => b.onclick = () => {
+      TPS.beat = +b.dataset.beat;
+      saveTPS();
+      $$("[data-beat]").forEach((x) => x.classList.toggle("on", x === b));
+    });
+    $("#tpst").onclick = tpStop2;
+    $$("[data-tpgo]").forEach((b) => b.onclick = async () => {
+      if (tpRun) {
+        tpStop2();
+        return;
+      }
+      const mode = b.dataset.tpgo, my = tpRun = Date.now();
+      b.classList.add("on");
+      const wait2 = (ms) => new Promise((r) => setTimeout(r, ms));
+      for (let li = 0; li < p.lines.length && tpRun === my; li++) {
+        const row = $('.tpline[data-li="'.concat(li, '"]'));
+        row && row.scrollIntoView({ block: "center", behavior: "smooth" });
+        $("#tpmsg").textContent = "👂";
+        for (let k = 0; k < p.lines[li].length && tpRun === my; k++) {
+          const c = $('[data-k="'.concat(li, "-").concat(k, '"]'));
+          $$(".tps.on").forEach((x) => x.classList.remove("on"));
+          c && c.classList.add("on");
+          tpSay2(p.lines[li][k]);
+          await wait2(TPS.beat);
+        }
+        $$(".tps.on").forEach((x) => x.classList.remove("on"));
+        if (mode === "tir" && tpRun === my) {
+          $("#tpmsg").textContent = TPT("your");
+          row && row.classList.add("turn");
+          await wait2(TPS.beat * p.lines[li].length + 900);
+          row && row.classList.remove("turn");
+        } else await wait2(TPS.beat * 0.6);
+      }
+      if (tpRun === my) {
+        tpStop2();
+        if (mode === "tir") $("#tpdone").classList.add("glow");
+      }
+    });
+    $("#tpdone").onclick = () => {
+      tpStop2();
+      if (!TPS.done[n]) {
+        TPS.done[n] = 1;
+        saveTPS();
+        try {
+          P.pts += 10;
+          saveP();
+        } catch (e) {
+        }
+      }
+      try {
+        confetti2();
+        reward2("tilawati");
+      } catch (e) {
+      }
+      $("#tpdone").innerHTML = "⭐ " + esc(TPT("done"));
+    };
+    leave = tpStop2;
   }, psCard2 = function(d, i, kind) {
     return '<div class="card doa"><b>'.concat(esc(T3(d.n)), '</b><p class="ar dar">').concat(esc(d.ar), '</p><p class="dlat">').concat(esc(d.l), '</p><p style="margin:4px 0">').concat(esc(T3(d.m)), '</p><p class="sm mut" style="margin:4px 0 8px">').concat(esc(d.r), '</p><button class="btn g sm2" data-psp="').concat(kind, ":").concat(i, '">').concat(ic("play")).concat(esc(PST("listen")), "</button></div>");
   }, vPuasa2 = function(h) {
@@ -9246,7 +9555,7 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
       $("#amc").textContent = T.amined;
     };
   };
-  var markDay = markDay2, streak = streak2, toast = toast2, playSrcs = playSrcs2, stopAudio = stopAudio2, dropBasmalah = dropBasmalah2, confetti = confetti2, tick = tick2, applyTheme = applyTheme2, route = route2, sheet = sheet2, vHome = vHome2, forms = forms2, vHija = vHija2, openLetter = openLetter2, vTaj = vTaj2, vQuran = vQuran2, ayahHTML = ayahHTML2, drawPlayer = drawPlayer2, arTokens = arTokens2, vMur = vMur2, quiz = quiz2, opts = opts2, mSambung = mSambung2, mTebak = mTebak2, mHuruf = mHuruf2, mTaj = mTaj2, openSettings = openSettings2, themePicker = themePicker2, modePicker = modePicker2, setMode = setMode2, wirePickers = wirePickers2, openModes = openModes2, onboarding = onboarding2, bgStart = bgStart2, bgStop = bgStop2, silence = silence2, hfPct = hfPct2, dayTimes = dayTimes2, nextPrayer = nextPrayer2, hijri = hijri2, gdate = gdate2, methodFor = methodFor2, setLoc = setLoc2, pickLoc = pickLoc2, getGPS = getGPS2, schedAdzan = schedAdzan2, playAdzan = playAdzan2, vSholat = vSholat2, sunSVG = sunSVG2, vKiblat = vKiblat2, zDayRoll = zDayRoll2, vZikir = vZikir2, hadCard = hadCard2, vHadits = vHadits2, wireHad = wireHad2, homeIbadah = homeIbadah2, ttsSpeak = ttsSpeak2, ttsStop = ttsStop2, vDoa = vDoa2, addAmin = addAmin2, vKeluarga = vKeluarga2, thLoad = thLoad2, thSave = thSave2, vAsma = vAsma2, hParts = hParts2, vKalender = vKalender2, vZakat = vZakat2, openExt = openExt2, mLoc = mLoc2, mxCached = mxCached2, vMasjid = vMasjid2, vTatacara = vTatacara2, shSeq = shSeq2, vBimbing = vBimbing2, ambPanel = ambPanel2, shRecCard = shRecCard2, wireShRec = wireShRec2, lyrLine = lyrLine2, asmaSongCard = asmaSongCard2, wireAsmaSong = wireAsmaSong2, closeKar = closeKar2, openKar = openKar2, karFX = karFX2, vTilawati = vTilawati2, tirStop = tirStop2, kidMascot = kidMascot2, kidHello = kidHello2, reward = reward2, rwNext = rwNext2, lvlCard = lvlCard2, misCheck = misCheck2, misCard = misCard2, giftCard = giftCard2, engageBlock = engageBlock2, wireEngage = wireEngage2, vHadiah = vHadiah2, kidBuddy = kidBuddy2, psCard = psCard2, vPuasa = vPuasa2, canTTS = canTTS2, vJuzAmma = vJuzAmma2, jaMap = jaMap2, iqPages = iqPages2, iqPct = iqPct2, vIqro = vIqro2, iqPage = iqPage2, vLisensi = vLisensi2;
+  var markDay = markDay2, streak = streak2, toast = toast2, playSrcs = playSrcs2, stopAudio = stopAudio2, dropBasmalah = dropBasmalah2, confetti = confetti2, tick = tick2, applyTheme = applyTheme2, route = route2, sheet = sheet2, vHome = vHome2, forms = forms2, vHija = vHija2, openLetter = openLetter2, vTaj = vTaj2, vQuran = vQuran2, ayahHTML = ayahHTML2, drawPlayer = drawPlayer2, arTokens = arTokens2, vMur = vMur2, quiz = quiz2, opts = opts2, mSambung = mSambung2, mTebak = mTebak2, mHuruf = mHuruf2, mTaj = mTaj2, openSettings = openSettings2, themePicker = themePicker2, modePicker = modePicker2, setMode = setMode2, wirePickers = wirePickers2, openModes = openModes2, onboarding = onboarding2, bgStart = bgStart2, bgStop = bgStop2, silence = silence2, hfPct = hfPct2, dayTimes = dayTimes2, nextPrayer = nextPrayer2, hijri = hijri2, gdate = gdate2, methodFor = methodFor2, setLoc = setLoc2, pickLoc = pickLoc2, getGPS = getGPS2, schedAdzan = schedAdzan2, playAdzan = playAdzan2, vSholat = vSholat2, sunSVG = sunSVG2, vKiblat = vKiblat2, zDayRoll = zDayRoll2, vZikir = vZikir2, hadCard = hadCard2, vHadits = vHadits2, wireHad = wireHad2, homeIbadah = homeIbadah2, ttsSpeak = ttsSpeak2, ttsStop = ttsStop2, vDoa = vDoa2, addAmin = addAmin2, vKeluarga = vKeluarga2, thLoad = thLoad2, thSave = thSave2, vAsma = vAsma2, hParts = hParts2, vKalender = vKalender2, vZakat = vZakat2, openExt = openExt2, mLoc = mLoc2, mxCached = mxCached2, vMasjid = vMasjid2, vTatacara = vTatacara2, shSeq = shSeq2, vBimbing = vBimbing2, ambPanel = ambPanel2, shRecCard = shRecCard2, wireShRec = wireShRec2, lyrLine = lyrLine2, asmaSongCard = asmaSongCard2, wireAsmaSong = wireAsmaSong2, closeKar = closeKar2, openKar = openKar2, karFX = karFX2, vTilawati = vTilawati2, tirStop = tirStop2, kidMascot = kidMascot2, kidHello = kidHello2, reward = reward2, rwNext = rwNext2, lvlCard = lvlCard2, misCheck = misCheck2, misCard = misCard2, giftCard = giftCard2, engageBlock = engageBlock2, wireEngage = wireEngage2, vHadiah = vHadiah2, kidBuddy = kidBuddy2, tpPage = tpPage2, tpSay = tpSay2, tpStop = tpStop2, vTilP = vTilP2, psCard = psCard2, vPuasa = vPuasa2, canTTS = canTTS2, vJuzAmma = vJuzAmma2, jaMap = jaMap2, iqPages = iqPages2, iqPct = iqPct2, vIqro = vIqro2, iqPage = iqPage2, vLisensi = vLisensi2;
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = (s) => String(s != null ? s : "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   const p3 = (n) => String(n).padStart(3, "0");
@@ -9415,7 +9724,7 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
     return g[rnd(g.length)];
   };
   const NAV = [["home", "home", "home"], ["learn", "star", "hija"], ["quran", "book", "quran"], ["scroll", "phone", "scroll"], ["ibadah", "moon", "sholat"], ["mur", "brain", "mur"]];
-  const NAVOF = { hija: "learn", tajwid: "learn", baca: "quran", sholat: "ibadah", kiblat: "ibadah", zikir: "ibadah", hadits: "ibadah", doa: "ibadah", hafal: "mur", yasin: "ibadah", tahlil: "ibadah", tatacara: "ibadah", rekam: "ibadah", hadiah: "home", puasa: "ibadah", tilawati: "learn", asma: "ibadah", kalender: "ibadah", zakat: "ibadah", masjid: "ibadah", unduh: "ibadah", juzamma: "learn", iqro: "learn" };
+  const NAVOF = { hija: "learn", tajwid: "learn", baca: "quran", sholat: "ibadah", kiblat: "ibadah", zikir: "ibadah", hadits: "ibadah", doa: "ibadah", hafal: "mur", yasin: "ibadah", tahlil: "ibadah", tatacara: "ibadah", rekam: "ibadah", hadiah: "home", tilp: "learn", puasa: "ibadah", tilawati: "learn", asma: "ibadah", kalender: "ibadah", zakat: "ibadah", masjid: "ibadah", unduh: "ibadah", juzamma: "learn", iqro: "learn" };
   const lnTabs = (cur) => '<div class="tabs">'.concat([["hija", L("hija")], ["iqro", "Iqro' 1–6"], ["juzamma", L("jaT")], ["tilawati", "Tilawati"], ["tajwid", L("tajwid")]].map(([k, n]) => '<a class="tab'.concat(k === cur ? " on" : "", '" href="#').concat(k, '" style="text-decoration:none;display:inline-flex;align-items:center">').concat(esc(n), "</a>")).join(""), "</div>");
   $("#modeBtn").onclick = () => openModes2();
   $("#setBtn").onclick = () => openSettings2();
@@ -11894,7 +12203,7 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
       m: "Metode Tilawati",
       mS: "Tilawati mengajarkan membaca Al-Qur'an secara bertahap dengan irama Rost: guru membaca, murid menirukan bersama-sama (klasikal), lalu dibaca satu per satu dan disimak. Kuncinya: sedikit demi sedikit, diulang-ulang, dan gembira.",
       path: "Jalan belajar",
-      steps: [["Dengar & tirukan", "Dengarkan ayat pendek lalu tirukan. Pakai Mode Tirukan di bawah.", "#tilawati"], ["Kenal huruf & harakat", "Huruf hijaiyah dan fathah, kasrah, dhammah.", "#iqro"], ["Sambung huruf & panjang pendek", "Iqro' 3–6: huruf bersambung, mad, tanwin, sukun.", "#iqro"], ["Tajwid dasar", "Hukum nun mati, mim mati, dan mad yang paling sering.", "#tajwid"], ["Baca berirama", "Juz Amma dengan irama Rost, pelan dan tartil.", "#juzamma"]],
+      steps: [["Dengar & tirukan", "Baca huruf berharakat fathah dengan ketukan, lalu tirukan.", "#tilp"], ["Kenal huruf & harakat", "Huruf hijaiyah dan fathah, kasrah, dhammah.", "#iqro"], ["Sambung huruf & panjang pendek", "Iqro' 3–6: huruf bersambung, mad, tanwin, sukun.", "#iqro"], ["Tajwid dasar", "Hukum nun mati, mim mati, dan mad yang paling sering.", "#tajwid"], ["Baca berirama", "Juz Amma dengan irama Rost, pelan dan tartil.", "#juzamma"]],
       tir: "Mode Tirukan",
       tirS: "Qari membaca satu ayat, lalu giliranmu menirukan. Cocok untuk anak belajar lancar mengaji.",
       voice: "Suara pengajar",
@@ -11917,7 +12226,7 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
       m: "The Tilawati method",
       mS: "Tilawati teaches Qur'an reading step by step with the Rost melody: the teacher recites, students repeat together, then each reads alone while others listen. The key: a little at a time, repeated, and joyful.",
       path: "Learning path",
-      steps: [["Listen & repeat", "Listen to a short verse and repeat it. Use Repeat Mode below.", "#tilawati"], ["Letters & vowels", "Hijaiyah letters with fathah, kasrah and dammah.", "#iqro"], ["Joined letters & lengths", "Iqro' 3–6: joined letters, madd, tanwin, sukun.", "#iqro"], ["Basic tajwid", "Rules of nun sakinah, mim sakinah and common madd.", "#tajwid"], ["Recite with melody", "Juz Amma with the Rost melody, slowly and clearly.", "#juzamma"]],
+      steps: [["Listen & repeat", "Read letters with fathah to a beat, then repeat.", "#tilp"], ["Letters & vowels", "Hijaiyah letters with fathah, kasrah and dammah.", "#iqro"], ["Joined letters & lengths", "Iqro' 3–6: joined letters, madd, tanwin, sukun.", "#iqro"], ["Basic tajwid", "Rules of nun sakinah, mim sakinah and common madd.", "#tajwid"], ["Recite with melody", "Juz Amma with the Rost melody, slowly and clearly.", "#juzamma"]],
       tir: "Repeat Mode",
       tirS: "The reciter reads one verse, then it's your turn to repeat. Great for children learning to read fluently.",
       voice: "Teacher's voice",
@@ -11940,7 +12249,7 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
       m: "Die Tilawati-Methode",
       mS: "Tilawati lehrt das Koranlesen Schritt für Schritt mit der Rost-Melodie: Die Lehrkraft rezitiert, die Kinder sprechen gemeinsam nach, dann liest jedes allein. Das Wichtigste: wenig auf einmal, oft wiederholen, mit Freude.",
       path: "Lernweg",
-      steps: [["Hören & nachsprechen", "Einen kurzen Vers hören und nachsprechen. Unten den Nachsprech-Modus nutzen.", "#tilawati"], ["Buchstaben & Vokale", "Hijaiyah-Buchstaben mit Fatha, Kasra und Damma.", "#iqro"], ["Verbundene Buchstaben & Längen", "Iqro' 3–6: Verbindungen, Madd, Tanwin, Sukun.", "#iqro"], ["Grundlagen des Tadschwid", "Regeln für Nun Sakina, Mim Sakina und häufige Madd.", "#tajwid"], ["Mit Melodie lesen", "Dschuz Amma mit Rost-Melodie, langsam und deutlich.", "#juzamma"]],
+      steps: [["Hören & nachsprechen", "Buchstaben mit Fatha im Takt lesen und nachsprechen.", "#tilp"], ["Buchstaben & Vokale", "Hijaiyah-Buchstaben mit Fatha, Kasra und Damma.", "#iqro"], ["Verbundene Buchstaben & Längen", "Iqro' 3–6: Verbindungen, Madd, Tanwin, Sukun.", "#iqro"], ["Grundlagen des Tadschwid", "Regeln für Nun Sakina, Mim Sakina und häufige Madd.", "#tajwid"], ["Mit Melodie lesen", "Dschuz Amma mit Rost-Melodie, langsam und deutlich.", "#juzamma"]],
       tir: "Nachsprech-Modus",
       tirS: "Der Rezitator liest einen Vers, dann sprichst du nach. Ideal für Kinder, die flüssig lesen lernen.",
       voice: "Stimme der Lehrkraft",
@@ -12180,6 +12489,17 @@ const DOA_WAKTU = [["Sepertiga malam terakhir", "The last third of the night", "
   };
   window.addEventListener("hashchange", () => setTimeout(kidBuddy2, 50));
   setTimeout(kidBuddy2, 600);
+  const TP_L = [["أَ", "a", "Alif"], ["بَ", "ba", "Ba"], ["تَ", "ta", "Ta"], ["ثَ", "tsa", "Tsa"], ["جَ", "ja", "Jim"], ["حَ", "ha", "Ha"], ["خَ", "kho", "Kho"], ["دَ", "da", "Dal"], ["ذَ", "dza", "Dzal"], ["رَ", "ro", "Ro"], ["زَ", "za", "Zai"], ["سَ", "sa", "Sin"], ["شَ", "sya", "Syin"], ["صَ", "sho", "Shod"], ["ضَ", "dho", "Dhod"], ["طَ", "tho", "Tho"], ["ظَ", "zho", "Zho"], ["عَ", "'a", "'Ain"], ["غَ", "gho", "Ghoin"], ["فَ", "fa", "Fa"], ["قَ", "qo", "Qof"], ["كَ", "ka", "Kaf"], ["لَ", "la", "Lam"], ["مَ", "ma", "Mim"], ["نَ", "na", "Nun"], ["وَ", "wa", "Wau"], ["هَ", "ha", "Ha'"], ["يَ", "ya", "Ya"]];
+  const TP_TX = {
+    id: { t: "Latihan ala Tilawati", s: "Belajar membaca huruf berharakat fathah, baris demi baris, dengan ketukan berirama. Dengar, ikuti, lalu tirukan!", pg: "Halaman", newL: "Kenalan huruf baru", play: "Dengar & ikuti", tir: "Tirukan", stop: "Berhenti", slow: "Pelan", mid: "Sedang", fast: "Cepat", done: "Selesai halaman ini", your: "Giliranmu! 🎤", tap: "Ketuk huruf untuk mendengar", back: "Semua halaman", note: "Latihan buatan aplikasi dengan gaya metode Tilawati (bukan buku resmi Tilawati). Suara memakai suara Arab di HP.", next: "Halaman berikutnya" },
+    en: { t: "Tilawati-style practice", s: "Learn to read letters with fathah, line by line, with a rhythmic beat. Listen, follow, then repeat!", pg: "Page", newL: "Meet a new letter", play: "Listen & follow", tir: "Repeat", stop: "Stop", slow: "Slow", mid: "Medium", fast: "Fast", done: "Finish this page", your: "Your turn! 🎤", tap: "Tap a letter to hear it", back: "All pages", note: "App-made practice in the style of the Tilawati method (not the official Tilawati book). Uses the phone's Arabic voice.", next: "Next page" },
+    de: { t: "Übung im Tilawati-Stil", s: "Buchstaben mit Fatha Zeile für Zeile im Rhythmus lesen. Hören, mitlesen, nachsprechen!", pg: "Seite", newL: "Neuer Buchstabe", play: "Hören & mitlesen", tir: "Nachsprechen", stop: "Stopp", slow: "Langsam", mid: "Mittel", fast: "Schnell", done: "Seite abschließen", your: "Du bist dran! 🎤", tap: "Buchstaben antippen zum Hören", back: "Alle Seiten", note: "Übung der App im Stil der Tilawati-Methode (nicht das offizielle Tilawati-Buch). Nutzt die arabische Stimme des Handys.", next: "Nächste Seite" }
+  };
+  const TPT = (k) => (TP_TX[S.lang] || TP_TX.id)[k];
+  const TPS = load("tilp", { done: {}, beat: 900 });
+  const saveTPS = () => keep("tilp", TPS);
+  const TP_PAGES = 27;
+  let tpRun = 0, tpCur = 0;
   const PS_TX = {
     id: {
       t: "Puasa",
